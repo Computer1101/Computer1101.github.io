@@ -1,6 +1,12 @@
 # 计算机1101 · 个人官网
 
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-00e5ff?style=for-the-badge&logo=github)](https://computer1101.github.io/)
+
 科技感单页官网，数据来自 B 站公开 API（快照时间：2026-12-13）。
+
+## 🌐 在线访问
+**GitHub Pages：** https://computer1101.github.io/
+**源码仓库：** https://github.com/Computer1101/Computer1101.github.io
 
 ## 打开方式
 直接双击 `index.html` 即可在浏览器打开（纯静态，无需安装依赖）。
@@ -9,6 +15,11 @@
 python -m http.server 8099 --directory <本目录>
 ```
 然后浏览器访问 http://127.0.0.1:8099
+
+## 部署说明
+本仓库为 `Computer1101.github.io`，GitHub Pages 已从 `main` 分支根目录自动发布。
+推送到 `main` 后约 1 分钟即可在 https://computer1101.github.io/ 看到更新。
+根目录的 `.nojekyll` 用于禁用 Jekyll，确保 `assets/` 等文件原样发布。
 
 ## 页面结构
 - 首页 Hero：头像、等级/勋章、实时时钟、B站/GitHub/粉丝群入口
@@ -25,5 +36,4 @@ python -m http.server 8099 --directory <本目录>
 - `assets/` — 头像、空间背景图与 32 张视频封面（已本地化）
 
 ## 更新数据
-编辑 `data.json` 后，重新生成 `data.js`：在浏览器控制台或 Node 中执行
-`window.SITE_DATA = <data.json 内容>` 并写入 `data.js`。
+编辑 `data.json` 后，把 `data.js` 中的 `window.SITE_DATA = ...` 同步为相同的 JSON 内容，再提交推送即可。
