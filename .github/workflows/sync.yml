@@ -1,0 +1,40 @@
+name: sync-bilibili
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-bilibili
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Pull live creator stats
+        env:
+          BILI_COOKIE: ${{ secrets.BILI_COOKIE }}
+        run: node scripts/sync-live.js
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "Computer1101"
+          git config user.email "178016156+Computer1101@users.noreply.github.com"
+          git add data.json data.js
+          if git diff --staged --quiet; then
+            echo "no data change"
+          else
+            git commit -m "chore: live sync $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

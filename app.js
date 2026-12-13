@@ -177,7 +177,13 @@
 
   /* stats counters */
   function renderStats(){
-    const targets={fans:D.profile.fans,likes:D.profile.likes,archives:D.profile.archiveCount,following:D.profile.following};
+    const p=D.profile, dl=p.deltas||{};
+    const targets={plays:p.plays,replies:p.replies,danmaku:p.danmaku,coins:p.coins,likes:p.likes,shares:p.shares,favs:p.favs,fans:p.fans,archives:p.archiveCount,following:p.following};
+    $$(".stat-card .delta").forEach(el=>{
+      const k=el.dataset.deltaKey, n=dl[k];
+      if(n==null){el.style.display="none";return;}
+      el.style.display=""; el.textContent="▲ "+Number(n).toLocaleString("en-US")+" 今日";
+    });
     $$(".stat-card .num").forEach(el=>{
       const key=el.dataset.key;
       if(key&&targets[key]!=null){el.dataset.count=targets[key];el.textContent=(+targets[key]).toLocaleString("en-US");}
@@ -203,8 +209,18 @@
 
   /* hero numbers */
   function renderHero(){
-    $("#heroLikes").textContent=D.profile.likes.toLocaleString("en-US");
-    $("#heroFans").textContent=D.profile.fans.toLocaleString("en-US");
+    const p=D.profile, dl=p.deltas||{};
+    $("#heroLikes").textContent=(p.likes||0).toLocaleString("en-US");
+    $("#heroFans").textContent=(p.fans||0).toLocaleString("en-US");
+    const hd=$("#heroLikesDelta"), fd=$("#heroFansDelta");
+    if(hd) hd.textContent=dl.likes!=null?"▲ 今日 "+dl.likes:"";
+    if(fd) fd.textContent=dl.fans!=null?"▲ 今日 "+dl.fans:"";
+    const ia=$("#infoArchives"), ip=$("#infoPlays"), wt=$("#worksTotal");
+    if(wt&&p.archiveCount!=null) wt.textContent=p.archiveCount;
+    if(ia&&p.archiveCount!=null) ia.textContent=p.archiveCount;
+    if(ip&&p.plays!=null) ip.textContent=fmt(p.plays);
+    const sq=$("#statsUpdated");
+    if(sq) sq.textContent=p.syncedAt?"更新于 "+new Date(p.syncedAt).toLocaleString("zh-CN",{hour12:false}):"";
   }
 
   /* build everything from current data */
@@ -217,34 +233,65 @@
   }
   renderAll(); observeStats();
 
-  /* ===== SYNC ===== */
-  const syncBtn=$("#syncBtn"), syncText=$("#syncText"), toast=$("#toast");
+  /* ===== LIVE SYNC ===== */
+  const syncBtn=$("#syncBtn"), toast=$("#toast"), syncLabel=$(".sync-label",syncBtn);
+  let liveBadge=$("#statsUpdated");
   function showToast(msg,ok=true){
     toast.textContent=msg; toast.className="toast show"+(ok?"":" err");
     clearTimeout(showToast._t); showToast._t=setTimeout(()=>toast.classList.remove("show"),3200);
   }
-  function stamp(){
-    const s=D.profile.syncedAt;
-    if(s){const d=new Date(s);syncText.textContent="上次同步 "+d.toLocaleString("zh-CN",{hour12:false});}
-    else syncText.textContent="数据来自 BILIBILI API";
+  function paintLive(){
+    renderAll(); paintSync();
   }
-  stamp();
-  const syncLabel=$(".sync-label",syncBtn);
+  function paintSync(){
+    const s=D.profile.syncedAt;
+    if(liveBadge){
+      if(s){
+        const d=new Date(s), hh=String(d.getHours()).padStart(2,"0"), mm=String(d.getMinutes()).padStart(2,"0");
+        liveBadge.textContent="LIVE · 数据更新于 "+hh+":"+mm;
+      } else liveBadge.textContent="LIVE · BILIBILI API";
+    }
+    if(syncLabel){
+      const d=s?new Date(s):null;
+      syncLabel.textContent=d?String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"):"同步";
+    }
+  }
+  async function pullLive(manual){
+    const r=await fetch("data.json?v="+Date.now(),{cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    const fresh=await r.json();
+    if(!fresh||!Array.isArray(fresh.videos)||!fresh.videos.length) throw new Error("bad data");
+    const before=fresh.profile&&fresh.profile.plays;
+    window.SITE_DATA=fresh; D=fresh; paintLive();
+    if(manual) showToast(before?"✓ 已同步 · 总播放 "+fmt(before):"✓ 已同步最新数据");
+  }
+  paintSync();
   syncBtn.addEventListener("click",async()=>{
     if(syncBtn.classList.contains("busy"))return;
-    syncBtn.classList.add("busy"); syncBtn.disabled=true;
-    syncLabel.textContent="同步中…";
-    try{
-      const r=await fetch("data.json?_ts="+Date.now(),{cache:"no-store"});
-      if(!r.ok)throw new Error("HTTP "+r.status);
-      const fresh=await r.json();
-      if(!fresh||!Array.isArray(fresh.videos)||!fresh.videos.length)throw new Error("bad data");
-      window.SITE_DATA=fresh; D=fresh; renderAll(); stamp();
-      showToast("✓ 已同步 "+fresh.videos.length+" 个视频");
-    }catch(e){
-      showToast("同步失败："+e.message,false);
-    }finally{
-      syncBtn.classList.remove("busy"); syncBtn.disabled=false; syncLabel.textContent="同步";
-    }
+    syncBtn.classList.add("busy"); syncBtn.disabled=true; syncBtn.classList.add("spin");
+    syncLabel.textContent="同步中";
+    try{ await pullLive(true); }
+    catch(e){ showToast("同步失败："+e.message,false); }
+    finally{ syncBtn.classList.remove("busy","spin"); syncBtn.disabled=false; paintSync(); }
   });
+  /* auto live refresh: cheap poll of data.json (CDN-busted) every 90s */
+  let autoTimer=0,lastSig="";
+  async function pollLive(){
+    if(document.hidden) return;
+    try{
+      const r=await fetch("data.json?v="+Date.now(),{cache:"no-store"});
+      if(!r.ok) return;
+      const fresh=await r.json();
+      if(!fresh||!fresh.profile) return;
+      const sig=JSON.stringify([fresh.profile.plays,fresh.profile.likes,fresh.profile.fans,fresh.profile.syncedAt]);
+      if(sig===lastSig) return;
+      lastSig=sig;
+      window.SITE_DATA=fresh; D=fresh; paintLive();
+      toast.textContent="⚡ 实时数据已更新"; toast.className="toast show";
+      clearTimeout(showToast._t); showToast._t=setTimeout(()=>toast.classList.remove("show"),2600);
+    }catch(e){}
+  }
+  lastSig=JSON.stringify([D.profile.plays,D.profile.likes,D.profile.fans,D.profile.syncedAt]);
+  autoTimer=setInterval(pollLive,90000);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive();});
 })();

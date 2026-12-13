@@ -57,8 +57,8 @@
         <img src="assets/avatar.jpg" alt="计算机1101 的头像">
         <div class="avatar-cap"><strong>计算机1101</strong><span>UID 2022315207 · BILIBILI</span></div>
       </div>
-      <div class="float-card glass f1"><small>粉丝 / FANS</small><strong id="heroFans">10,050</strong></div>
-      <div class="float-card glass f2"><small>获赞 / LIKES</small><strong id="heroLikes">111,632</strong></div>
+      <div class="float-card glass f1"><small>粉丝 / FANS</small><strong id="heroFans">10,065</strong><em class="float-delta" id="heroFansDelta">▲ 今日 29</em></div>
+      <div class="float-card glass f2"><small>点赞 / LIKES</small><strong id="heroLikes">106,285</strong><em class="float-delta" id="heroLikesDelta">▲ 今日 164</em></div>
       <div class="float-chip glass"><span class="live-dot"></span> SYSTEM ONLINE <b id="clock">00:00:00</b></div>
     </div>
   </div>
@@ -83,7 +83,7 @@
         <div class="info-row"><span>NAME</span><b>计算机1101</b></div>
         <div class="info-row"><span>UID</span><b>2022315207</b></div>
         <div class="info-row"><span>LEVEL</span><b>LV5 · 知名偶像</b></div>
-        <div class="info-row"><span>ARCHIVE</span><b>394 个作品</b></div>
+        <div class="info-row"><span>ARCHIVE</span><b><span id="infoArchives">394</span> 个作品 · <span id="infoPlays">264.6万</span> 播放</b></div>
         <div class="info-row"><span>LOCATION</span><b>赛博空间 / 方块宇宙</b></div>
         <div class="info-row"><span>GITHUB</span><b><a href="https://github.com/Computer1101" target="_blank" rel="noopener">@Computer1101 ↗</a></b></div>
       </div>
@@ -114,7 +114,7 @@
     </div>
     <div class="card-grid" id="cardGrid"></div>
     <div class="works-more" id="worksExpand"><button class="pill glassy works-expand" id="worksExpandBtn" type="button">展开其余视频 ↓</button></div>
-    <div class="works-more reveal"><a class="pill glassy" href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener">查看全部 394 个作品 ↗</a></div>
+    <div class="works-more reveal"><a class="pill glassy" href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener">查看全部 <span id="worksTotal">394</span> 个作品 ↗</a></div>
   </div>
 </section>
 
@@ -147,12 +147,16 @@
 <!-- STATS -->
 <section class="section" id="stats">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="sec-num">04 / 数据</span><h2>一些<span class="grad-text">冰冷数字</span></h2><p>来自 B 站公开数据。</p></div>
+    <div class="sec-head reveal"><span class="sec-num">04 / 数据</span><h2>一些<span class="grad-text">冰冷数字</span></h2><p>来自 B 站创作者中心实时数据 · 每日自动同步。</p><div class="live-badge" id="statsUpdated"><i></i><span>LIVE · BILIBILI API</span></div></div>
     <div class="stats-grid">
-      <div class="glass stat-card reveal"><small>粉丝 / FOLLOWERS</small><strong class="num" data-count="10050" data-key="fans">0</strong><i class="ic">◉</i></div>
-      <div class="glass stat-card reveal"><small>获赞 / TOTAL LIKES</small><strong class="num" data-count="111632" data-key="likes">0</strong><i class="ic">♥</i></div>
-      <div class="glass stat-card reveal"><small>作品 / ARCHIVES</small><strong class="num" data-count="394" data-key="archives">0</strong><i class="ic">▤</i></div>
-      <div class="glass stat-card reveal"><small>关注 / FOLLOWING</small><strong class="num" data-count="5000" data-key="following">0</strong><i class="ic">⌁</i></div>
+<div class="glass stat-card reveal"><small>播放量 / PLAYS</small><strong class="num" data-count="2645661" data-key="plays">0</strong><em class="delta" data-delta-key="plays">▲ 2239 今日</em><i class="ic">▶</i></div>
+<div class="glass stat-card reveal"><small>评论 / REPLIES</small><strong class="num" data-count="7140" data-key="replies">0</strong><em class="delta" data-delta-key="replies">▲ 7 今日</em><i class="ic">▤</i></div>
+<div class="glass stat-card reveal"><small>弹幕 / DANMAKU</small><strong class="num" data-count="6355" data-key="danmaku">0</strong><em class="delta" data-delta-key="danmaku">▲ 22 今日</em><i class="ic">✳</i></div>
+<div class="glass stat-card reveal"><small>投币 / COINS</small><strong class="num" data-count="4254" data-key="coins">0</strong><em class="delta" data-delta-key="coins">▲ 8 今日</em><i class="ic">◎</i></div>
+<div class="glass stat-card reveal"><small>点赞 / LIKES</small><strong class="num" data-count="106285" data-key="likes">0</strong><em class="delta" data-delta-key="likes">▲ 164 今日</em><i class="ic">♥</i></div>
+<div class="glass stat-card reveal"><small>分享 / SHARES</small><strong class="num" data-count="9287" data-key="shares">0</strong><em class="delta" data-delta-key="shares">▲ 44 今日</em><i class="ic">↗</i></div>
+<div class="glass stat-card reveal"><small>收藏 / FAVORITES</small><strong class="num" data-count="33845" data-key="favs">0</strong><em class="delta" data-delta-key="favs">▲ 101 今日</em><i class="ic">☆</i></div>
+<div class="glass stat-card reveal"><small>粉丝 / FANS</small><strong class="num" data-count="10065" data-key="fans">0</strong><em class="delta" data-delta-key="fans">▲ 29 今日</em><i class="ic">◉</i></div>
     </div>
     <div class="glass chart-panel reveal">
       <div class="chart-head"><b>TOP 5 播放量排行</b><small>LIVE DATA · BILIBILI API</small></div>
