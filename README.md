@@ -1,1 +1,39 @@
-IyDorqHnrpfmnLoxMTAxIMK3IOS4quS6uuWumOe9kQoKWyFbR2l0SHViIFBhZ2VzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0dpdEh1YiUyMFBhZ2VzLW9ubGluZS0wMGU1ZmY/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWdpdGh1YildKGh0dHBzOi8vY29tcHV0ZXIxMTAxLmdpdGh1Yi5pby8pCgrnp5HmioDmhJ/ljZXpobXlrpjnvZHvvIzmlbDmja7mnaXoh6ogQiDnq5nlhazlvIAgQVBJ77yI5b+r54Wn5pe26Ze077yaMjAyNi0xMi0xM++8ieOAggoKIyMg8J+MkCDlnKjnur/orr/pl64KKipHaXRIdWIgUGFnZXPvvJoqKiBodHRwczovL2NvbXB1dGVyMTEwMS5naXRodWIuaW8vCioq5rqQ56CB5LuT5bqT77yaKiogaHR0cHM6Ly9naXRodWIuY29tL0NvbXB1dGVyMTEwMS9Db21wdXRlcjExMDEuZ2l0aHViLmlvCgojIyDmiZPlvIDmlrnlvI8K55u05o6l5Y+M5Ye7IGBpbmRleC5odG1sYCDljbPlj6/lnKjmtY/op4jlmajmiZPlvIDvvIjnuq/pnZnmgIHvvIzml6DpnIDlronoo4Xkvp3otZbvvInjgIIK6Iul6KaB6YCa6L+H5pys5Zyw5pyN5Yqh5Zmo6K6/6Zeu77yaCmBgYApweXRob24gLW0gaHR0cC5zZXJ2ZXIgODA5OSAtLWRpcmVjdG9yeSA85pys55uu5b2VPgpgYGAK54S25ZCO5rWP6KeI5Zmo6K6/6ZeuIGh0dHA6Ly8xMjcuMC4wLjE6ODA5OQoKIyMg6YOo572y6K+05piOCuacrOS7k+W6k+S4uiBgQ29tcHV0ZXIxMTAxLmdpdGh1Yi5pb2DvvIxHaXRIdWIgUGFnZXMg5bey5LuOIGBtYWluYCDliIbmlK/moLnnm67lvZXoh6rliqjlj5HluIPjgIIK5o6o6YCB5YiwIGBtYWluYCDlkI7nuqYgMSDliIbpkp/ljbPlj6/lnKggaHR0cHM6Ly9jb21wdXRlcjExMDEuZ2l0aHViLmlvLyDnnIvliLDmm7TmlrDjgIIK5qC555uu5b2V55qEIGAubm9qZWt5bGxgIOeUqOS6juemgeeUqCBKZWt5bGzvvIznoa7kv50gYGFzc2V0cy9gIOetieaWh+S7tuWOn+agt+WPkeW4g+OAggoKIyMg6aG16Z2i57uT5p6ECi0g6aaW6aG1IEhlcm/vvJrlpLTlg4/jgIHnrYnnuqcv5YuL56ug44CB5a6e5pe25pe26ZKf44CBQuermS9HaXRIdWIv57KJ5Lid576k5YWl5Y+jCi0g5YWz5LqO77ya6Lqr5Lu95YWD5pWw5o2u44CB5oqA6IO95Y2h54mHCi0g5L2c5ZOB77yaMzIg5Liq6KeG6aKR77yM5oyJ5pKt5pS+6YeP5o6S5bqP77yM5pSv5oyB5YiG57G7562b6YCJ77yI6LWk55+z56eR5oqAL+WNoeacjeacui/lhbbku5bvvIkKLSDmlbDmja7vvJrnsonkuJ0v6I636LWeL+S9nOWTgS/lhbPms6jorqHmlbDlmaggKyBUT1A1IOaSreaUvumHj+aOkuihjOamnAotIOiBlOe7nO+8mkLnq5kvR2l0SHViIOaMiemSriArIOeyieS4nee+pOS/oeaBrwoKIyMg5paH5Lu26K+05piOCi0gYGluZGV4Lmh0bWxgIOKAlCDpobXpnaLnu5PmnoQKLSBgc3R5bGUuY3NzYCDigJQg5YWo6YOo5qC35byP5LiO5ZON5bqU5byP6K6+6K6hCi0gYGFwcC5qc2Ag4oCUIOS6pOS6kumAu+i+ke+8iOa7muWKqOOAgeetm+mAieOAgeWKqOeUu+OAgeiuoeaVsOWZqO+8iQotIGBkYXRhLmpzYCAvIGBkYXRhLmpzb25gIOKAlCDnq5nngrnmlbDmja7vvIhC56uZ6LWE5paZICsgMzIg5p2h6KeG6aKR77yJCi0gYGFzc2V0cy9gIOKAlCDlpLTlg4/jgIHnqbrpl7Tog4zmma/lm77kuI4gMzIg5byg6KeG6aKR5bCB6Z2i77yI5bey5pys5Zyw5YyW77yJCgojIyDmm7TmlrDmlbDmja4K57yW6L6RIGBkYXRhLmpzb25gIOWQju+8jOaKiiBgZGF0YS5qc2Ag5Lit55qEIGB3aW5kb3cuU0lURV9EQVRBID0gLi4uYCDlkIzmraXkuLrnm7jlkIznmoQgSlNPTiDlhoXlrrnvvIzlho3mj5DkuqTmjqjpgIHljbPlj6/jgII=
+# 计算机1101 · 个人官网
+
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-00e5ff?style=for-the-badge&logo=github)](https://computer1101.github.io/)
+
+科技感单页官网，数据来自 B 站公开 API（快照时间：2026-12-13）。
+
+## 🌐 在线访问
+**GitHub Pages：** https://computer1101.github.io/
+**源码仓库：** https://github.com/Computer1101/Computer1101.github.io
+
+## 打开方式
+直接双击 `index.html` 即可在浏览器打开（纯静态，无需安装依赖）。
+若要通过本地服务器访问：
+```
+python -m http.server 8099 --directory <本目录>
+```
+然后浏览器访问 http://127.0.0.1:8099
+
+## 部署说明
+本仓库为 `Computer1101.github.io`，GitHub Pages 已从 `main` 分支根目录自动发布。
+推送到 `main` 后约 1 分钟即可在 https://computer1101.github.io/ 看到更新。
+根目录的 `.nojekyll` 用于禁用 Jekyll，确保 `assets/` 等文件原样发布。
+
+## 页面结构
+- 首页 Hero：头像、等级/勋章、实时时钟、B站/GitHub/粉丝群入口
+- 关于：身份元数据、技能卡片
+- 作品：32 个视频，按播放量排序，支持分类筛选（赤石科技/卡服机/其他）
+- 数据：粉丝/获赞/作品/关注计数器 + TOP5 播放量排行榜
+- 联络：B站/GitHub 按钮 + 粉丝群信息
+
+## 文件说明
+- `index.html` — 页面结构
+- `style.css` — 全部样式与响应式设计
+- `app.js` — 交互逻辑（滚动、筛选、动画、计数器）
+- `data.js` / `data.json` — 站点数据（B站资料 + 32 条视频）
+- `assets/` — 头像、空间背景图与 32 张视频封面（已本地化）
+
+## 更新数据
+编辑 `data.json` 后，把 `data.js` 中的 `window.SITE_DATA = ...` 同步为相同的 JSON 内容，再提交推送即可。
