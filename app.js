@@ -191,13 +191,20 @@
     $("#cntAll").textContent=D.videos.length;
   }
   let statsAnimated=false;
+  let statsFallback=null;
+  function paintFinalStats(){
+    $$(".stat-card .num").forEach(el=>{el.textContent=(+el.dataset.count||0).toLocaleString("en-US");});
+  }
   function observeStats(){
     if(statsAnimated)return; statsAnimated=true;
+    const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(reduce){paintFinalStats();return;}
     $$(".stat-card .num").forEach(el=>{
       const target=+el.dataset.count,t0=performance.now(),dur=1400;
       el.textContent="0";
-      (function step(t){const p=Math.min((t-t0)/dur,1),ez=1-Math.pow(1-p,3);el.textContent=Math.floor(target*ez).toLocaleString("en-US");if(p<1)requestAnimationFrame(step);})(t0);
+      (function step(t){const p=Math.min((t-t0)/dur,1),ez=1-Math.pow(1-p,3);el.textContent=Math.floor(target*ez).toLocaleString("en-US");if(p<1)requestAnimationFrame(step);else el.textContent=target.toLocaleString("en-US");})(t0);
     });
+    clearTimeout(statsFallback); statsFallback=setTimeout(paintFinalStats,1700);
   }
 
   /* chart */
@@ -241,7 +248,7 @@
     clearTimeout(showToast._t); showToast._t=setTimeout(()=>toast.classList.remove("show"),3200);
   }
   function paintLive(){
-    renderAll(); paintSync();
+    renderAll(); paintFinalStats(); paintSync();
   }
   function paintSync(){
     const s=D.profile.syncedAt;
