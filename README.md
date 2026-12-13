@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-00e5ff?style=for-the-badge&logo=github)](https://computer1101.github.io/)
 
-Apple 玻璃拟态（glassmorphism）风格单页官网，数据来自 B 站公开 API（快照时间：2026-12-13）。
+Apple 液态玻璃（liquid glass）风格单页官网，支持浅色/深色切换，数据来自 B 站公开 API（快照时间：2026-12-13）。
 
 ## 🌐 在线访问
 **GitHub Pages：** https://computer1101.github.io/
@@ -26,15 +26,15 @@ python -m http.server 8099 --directory <本目录>
 - 关于：身份元数据、玻璃质感技能卡片
 - 作品：32 个视频，按播放量排序，支持分类筛选（赤石科技/卡服机/其他）
 - 数据：粉丝/获赞/作品/关注计数器 + TOP5 播放量排行榜（玻璃图表）
-- 履历：时间线展示 B 站成长里程碑
-- 联络：B站/GitHub 按钮 + 粉丝群信息
+- 履历：仿 GitHub 仓库提交样式的投稿热力图 + Contribution activity 列表（年份可切换）
+- 联络：B站/GitHub 按钮 + 真实粉丝群二维码图片
 
 ## 文件说明
 - `index.html` — 页面结构
-- `style.css` — 全部样式与响应式设计
-- `app.js` — 交互逻辑（滚动、筛选、动画、计数器）
+- `style.css` — 全部样式、液态玻璃质感、浅色/深色主题与响应式设计
+- `app.js` — 交互逻辑（主题切换、投稿热力图、滚动、筛选、动画、计数器）
 - `data.js` / `data.json` — 站点数据（B站资料 + 32 条视频）
-- `assets/` — 头像、空间背景图与 32 张视频封面（已本地化）
+- `assets/` — 头像、空间背景图、32 张视频封面与粉丝群二维码（已本地化）
 
 ## 更新数据
 编辑 `data.json` 后，把 `data.js` 中的 `window.SITE_DATA = ...` 同步为相同的 JSON 内容，再提交推送即可。
