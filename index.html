@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="计算机1101 的个人官网 — 赤石科技 / 我的世界红石与卡服机 / DeepSeek 实验。">
+<title>计算机1101 // SYSTEM.ONLINE</title>
+<link rel="icon" href="assets/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Orbitron:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home">
+    <span class="brand-mark">C<span>1</span></span>
+    <span class="brand-text">计算机<span class="accent">1101</span><small>// SYSTEM.ONLINE</small></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#home" class="active" data-i="01">首页</a>
+    <a href="#about" data-i="02">关于</a>
+    <a href="#works" data-i="03">作品</a>
+    <a href="#stats" data-i="04">数据</a>
+    <a href="#contact" data-i="05">联络</a>
+  </nav>
+  <a class="bilibili-btn" href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener">
+    <span class="dot"></span> BILIBILI ↗
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+</header>
+
+<div class="progress" id="progress"></div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-inner wrap">
+    <div class="hero-copy">
+      <div class="hero-tag" data-reveal><span class="tag-dot"></span> UID 2022315207 · LV5 · 知名偶像</div>
+      <h1 class="hero-title" data-reveal>
+        <span class="line">我不是<span class="glitch" data-text="人类">人类</span></span>
+        <span class="line outline">我是计算机1101</span>
+      </h1>
+      <p class="hero-desc" data-reveal>
+        赤石科技实验室主理人 · 我的世界红石工程师 · DeepSeek 重度实验者。<br>
+        用 50 毫秒一帧的脑回路，在方块世界里制造一些<span class="hl">不太正常</span>的东西。
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a href="#works" class="btn btn-primary">探索作品 <span>↗</span></a>
+        <a href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener" class="btn btn-ghost">关注我 <span>→</span></a>
+      </div>
+      <div class="hero-social" data-reveal>
+        <a href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener" title="Bilibili">◉ bilibili</a>
+        <a href="https://github.com/Computer1101" target="_blank" rel="noopener" title="GitHub">⌥ GitHub</a>
+        <span title="粉丝群">QQ 1015987132</span>
+      </div>
+    </div>
+    <div class="hero-visual" data-reveal>
+      <div class="avatar-ring ring-1"></div>
+      <div class="avatar-ring ring-2"></div>
+      <div class="avatar-ring ring-3"></div>
+      <div class="avatar-frame">
+        <img id="heroAvatar" src="assets/avatar.jpg" alt="计算机1101 的头像">
+        <div class="avatar-corner tl"></div><div class="avatar-corner tr"></div>
+        <div class="avatar-corner bl"></div><div class="avatar-corner br"></div>
+      </div>
+      <div class="badge-float badge-top">
+        <span class="badge-icon">◈</span>
+        <div><small>RARE BADGE</small><strong>知名偶像</strong></div>
+      </div>
+      <div class="badge-float badge-bottom">
+        <span class="badge-icon">⚡</span>
+        <div><small>TOTAL LIKES</small><strong id="heroLikes">111,632</strong></div>
+      </div>
+      <div class="terminal-chip">
+        <span class="chip-dot"></span> SYSTEM ONLINE <span class="chip-time" id="clock">00:00:00</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>SCROLL</span><i></i></div>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="section-num">01 / 关于</span>
+      <h2>一些<span class="accent">元数据</span></h2>
+      <p>// PROFILE.DAT — 解密中...</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card glass" data-reveal>
+        <div class="card-label"><span class="label-dot"></span> IDENTITY</div>
+        <h3>你好，我是 <span class="accent">计算机1101</span>。</h3>
+        <p>一个把「我的世界」当成实验室的人。专注红石机械、卡服机与各种「赤石科技」装置——把游戏机制压榨到极限，让服务器和观众都「吓哭」。</p>
+        <p>我的视频由 DeepSeek 燃烧数亿 token 制作，主打一个：脑洞先行，整活拉满。</p>
+        <div class="quote-line">"这是整个B站最帅的人" <span>— 个人签名</span></div>
+      </div>
+      <div class="about-info" data-reveal>
+        <div class="info-row"><span>NAME</span><strong>计算机1101</strong></div>
+        <div class="info-row"><span>UID</span><strong>2022315207</strong></div>
+        <div class="info-row"><span>LEVEL</span><strong>LV5 · 知名偶像</strong></div>
+        <div class="info-row"><span>LOCATION</span><strong>赛博空间 / 方块宇宙</strong></div>
+        <div class="info-row"><span>SIGNATURE</span><strong>我不是人类</strong></div>
+        <div class="info-row"><span>ARCHIVE</span><strong>394 个作品</strong></div>
+        <div class="info-row"><span>GITHUB</span><strong><a href="https://github.com/Computer1101" target="_blank" rel="noopener">@Computer1101 ↗</a></strong></div>
+      </div>
+    </div>
+    <div class="skill-grid" id="skillGrid"></div>
+  </div>
+</section>
+
+<!-- ============ WORKS ============ -->
+<section class="section works" id="works">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="section-num">02 / 作品</span>
+      <h2>精选<span class="accent">实验档案</span></h2>
+      <p>// ARCHIVE — 按播放量排序的暴力美学</p>
+    </div>
+    <div class="works-toolbar" data-reveal>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="active" data-filter="all">全部 <span id="cntAll">32</span></button>
+        <button data-filter="redstone">赤石科技</button>
+        <button data-filter="server">卡服机</button>
+        <button data-filter="other">其他实验</button>
+      </div>
+      <div class="works-sort">SORT: <span>VIEWS ↓</span></div>
+    </div>
+    <div class="card-grid" id="cardGrid"></div>
+    <div class="works-more" data-reveal>
+      <a href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener" class="btn btn-ghost">查看全部 394 个作品 ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="section stats" id="stats">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="section-num">03 / 数据</span>
+      <h2>实时<span class="accent">仪表盘</span></h2>
+      <p>// TELEMETRY — 来自 B 站 API 的冰冷数字</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-box glass" data-reveal><div class="stat-icon">◉</div><div class="stat-num" data-count="10050">0</div><div class="stat-label">粉丝 / FOLLOWERS</div></div>
+      <div class="stat-box glass" data-reveal><div class="stat-icon">♥</div><div class="stat-num" data-count="111632">0</div><div class="stat-label">获赞 / TOTAL LIKES</div></div>
+      <div class="stat-box glass" data-reveal><div class="stat-icon">▤</div><div class="stat-num" data-count="394">0</div><div class="stat-label">作品 / ARCHIVES</div></div>
+      <div class="stat-box glass" data-reveal><div class="stat-icon">⌁</div><div class="stat-num" data-count="5000">0</div><div class="stat-label">关注 / FOLLOWING</div></div>
+    </div>
+    <div class="chart-panel glass" data-reveal>
+      <div class="chart-head"><div><span class="label-dot"></span> TOP 5 播放量排行</div><small>LIVE DATA · BILIBILI API</small></div>
+      <div class="chart-body" id="chartBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap contact-inner">
+    <div data-reveal>
+      <span class="section-num">04 / 联络</span>
+      <h2>建立<span class="accent">连接</span></h2>
+      <p>有合作、整活、或者想一起折腾服务器？<br>扫描下方二维码 / 点击按钮，进入我的世界。</p>
+      <div class="contact-btns">
+        <a href="https://space.bilibili.com/2022315207" target="_blank" rel="noopener" class="btn btn-primary">B站主页 ↗</a>
+        <a href="https://github.com/Computer1101" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="contact-card glass" data-reveal>
+      <div class="card-label"><span class="label-dot"></span> FAN CLUB</div>
+      <div class="qr-wrap">
+        <div class="qr-placeholder">
+          <div class="qr-grid" aria-hidden="true"></div>
+          <div class="qr-center">1101</div>
+        </div>
+      </div>
+      <strong>粉丝群：1015987132</strong>
+      <small>QQ 搜索群号加入 · 与 1 万+ 同好共创</small>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">计算机<span class="accent">1101</span> <small>// 我不是人类</small></div>
+    <div class="footer-meta">DATA FROM BILIBILI API · MADE WITH <span>♥</span> & DEEPSEEK</div>
+    <div class="footer-links"><a href="#home">回到顶部 ↑</a></div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
