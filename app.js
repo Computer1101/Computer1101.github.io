@@ -1,5 +1,4 @@
 (() => {
-  const D = window.SITE_DATA;
   const $ = (s,c=document) => c.querySelector(s);
   const $$ = (s,c=document) => [...c.querySelectorAll(s)];
   const fmt = n => n >= 10000 ? (n/10000).toFixed(1)+"万" : n.toLocaleString("en-US");
@@ -45,7 +44,7 @@
 
   /* reveal */
   const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1});
-  const observeReveals = root => $$(".reveal",root||document).forEach(el=>{if(!el.classList.contains("in"))io.observe(el);});
+  const observeReveals = r => $$(".reveal",r||document).forEach(el=>{if(!el.classList.contains("in"))io.observe(el);});
   observeReveals();
 
   /* marquee */
@@ -65,12 +64,16 @@
   const skillIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$(".skill-bar i",e.target).forEach(i=>i.style.transform="scaleX("+(i.dataset.val/100)+")");skillIO.unobserve(e.target);}}),{threshold:.4});
   $$(".skill-card").forEach(el=>skillIO.observe(el)); observeReveals();
 
-  /* works */
-  const byViews=[...D.videos].sort((a,b)=>b.play-a.play);
+  /* ===== DATA-DRIVEN STATE ===== */
+  let D = window.SITE_DATA;
+  let byViews=[] , yearData={} , years=[] , curYear=2026 , expanded=true;
   let activeFilter="all", activeSort="hot";
+
   function classify(v){ const t=v.title; if(/卡服机|TPS|卡服/.test(t))return "server"; if(/赤石|镭射机|禁人塔|红石|赤石科技|EMP|地狱门/.test(t))return "redstone"; return "other"; }
+
+  /* works */
   function list(){ let a=activeFilter==="all"?byViews:byViews.filter(v=>classify(v)===activeFilter); return activeSort==="new"?[...a].sort((x,y)=>y.pubdate-x.pubdate):a; }
-  function cardHTML(v,i){
+  function cardHTML(v){
     const cat=classify(v), label=cat==="server"?"卡服机":cat==="redstone"?"赤石科技":"其他实验", hot=v.play>=50000;
     const date=new Date(v.pubdate*1000);
     return '<a class="glass work-card reveal" href="'+v.url+'" target="_blank" rel="noopener">' +
@@ -80,22 +83,24 @@
       '<div class="work-body"><div class="work-title">'+v.title+'</div><div class="work-meta"><span class="views">▶ <b>'+fmt(v.play)+'</b></span><span>弹幕 <b>'+fmt(v.danmaku)+'</b></span><span>'+date.getFullYear()+"."+String(date.getMonth()+1).padStart(2,"0")+'</span></div></div></a>';
   }
   const grid=$("#cardGrid");
-  function render(){ const L=list(); grid.innerHTML=L.length?L.map(cardHTML).join(""):'<div class="empty-state">// NO DATA FOUND</div>'; observeReveals(grid); }
-  render();
-  $("#filterTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#filterTabs button").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeFilter=b.dataset.filter;render();});
-  $("#sortBtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#sortBtns button").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeSort=b.dataset.sort;render();});
-  $("#cntAll").textContent=D.videos.length;
+  function renderWorks(){ const L=list(); grid.innerHTML=L.length?L.map(cardHTML).join(""):'<div class="empty-state">// NO DATA FOUND</div>'; observeReveals(grid); }
+  $("#filterTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#filterTabs button").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeFilter=b.dataset.filter;renderWorks();});
+  $("#sortBtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#sortBtns button").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeSort=b.dataset.sort;renderWorks();});
 
   /* ===== GitHub-style contribution graph ===== */
   const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  const MON_CN=["一月","二月","三月","四月","五月","六月","七月","八月","九月","十月","十一月","十二月"];
+  const MON_EN=["January","February","March","April","May","June","July","August","September","October","November","December"];
   const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
-  const yearData={};
-  D.videos.forEach(v=>{const d=new Date(v.pubdate*1000);(yearData[d.getFullYear()]=yearData[d.getFullYear()]||[]).push({...v,date:d});});
-  const years=[...new Set([...Object.keys(yearData).map(Number),2025,2024,2023])].sort((a,b)=>b-a);
-  let curYear=years[0], expanded=false;
+  function buildYearData(){
+    yearData={};
+    D.videos.forEach(v=>{const d=new Date(v.pubdate*1000);(yearData[d.getFullYear()]=yearData[d.getFullYear()]||[]).push({...v,date:d});});
+    years=[...new Set([...Object.keys(yearData).map(Number),2025,2024,2023])].sort((a,b)=>b-a);
+    if(!years.includes(curYear))curYear=years[0];
+  }
   const tabs=$("#yearTabs");
-  tabs.innerHTML=years.map(y=>'<button class="year-tab'+(y===curYear?" on":"")+'" data-y="'+y+'">'+y+'</button>').join("");
+  function buildYearTabs(){
+    tabs.innerHTML=years.map(y=>'<button class="year-tab'+(y===curYear?" on":"")+'" data-y="'+y+'">'+y+'</button>').join("");
+  }
   tabs.addEventListener("click",e=>{
     const b=e.target.closest(".year-tab"); if(!b)return;
     $$(".year-tab",tabs).forEach(x=>x.classList.remove("on")); b.classList.add("on");
@@ -131,7 +136,9 @@
     const c=e.target.closest(".cg-day.has"); if(c&&c.dataset.url)window.open(c.dataset.url,"_blank","noopener");
   });
 
-  const MON_EN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  let maxPlay=Math.max(1,...D.videos.map(v=>v.play));
+
+  /* activity: every single video as its own commit-style row */
   function renderActivity(year){
     const vs=(yearData[year]||[]).slice().sort((a,b)=>b.pubdate-a.pubdate);
     const groups=new Map();
@@ -139,11 +146,17 @@
     const keys=[...groups.keys()];
     const shown=expanded?keys:keys.slice(0,3);
     const max=Math.max(1,...keys.map(k=>groups.get(k).length));
-    let html=shown.map((k,idx)=>{
-      const [y,m]=k.split("-").map(Number),list=groups.get(k),best=[...list].sort((a,b)=>b.play-a.play)[0];
-      const rows='<div class="act-row"><span class="act-ic">⑂</span><div class="act-txt">Created <b>'+list.length+' commit'+(list.length>1?"s":"")+'</b> in 1 repository · 最热：<a href="'+best.url+'" target="_blank" rel="noopener">'+best.title+'</a><span class="lang">'+MON[m-1]+'</span></div><div class="act-side"><div class="act-bar"><i data-w="'+(list.length/max)+'"></i></div><small>'+list.length+' commits</small></div></div>';
+    const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    let html=shown.map(k=>{
+      const [y,m]=k.split("-").map(Number),list=groups.get(k);
+      const rows=list.map((v,i)=>{
+        const d=new Date(v.pubdate*1000);
+        const day=(d.getMonth()+1)+"月"+d.getDate()+"日";
+        const w=Math.min(1,v.play/maxPlay);
+        return '<div class="act-row"><span class="act-ic">⑂</span><div class="act-txt">投稿 <a href="'+v.url+'" target="_blank" rel="noopener">'+esc(v.title)+'</a><span class="lang">'+day+'</span></div><div class="act-side"><div class="act-bar"><i data-w="'+w+'"></i></div><small>'+fmt(v.play)+' 播放</small></div></div>';
+      }).join("");
       const repoRow=(year===2026&&m===11)?'<div class="act-row"><span class="act-ic">▤</span><div class="act-txt">Created 1 repository · <a href="https://github.com/Computer1101/Computer1101.github.io" target="_blank" rel="noopener">Computer1101/Computer1101.github.io</a><span class="lang">CSS</span></div><div class="act-side"><small>Dec 13</small></div></div>':"";
-      return '<div class="act-group"><div class="act-month">'+MON_EN[m-1]+" "+y+'</div>'+rows+repoRow+'</div>';
+      return '<div class="act-group"><div class="act-month">'+MON_EN[m-1]+" "+y+' <span class="act-cnt">'+list.length+' 个视频</span></div>'+rows+repoRow+'</div>';
     }).join("");
     if(!html)html='<div class="act-group"><div class="act-txt" style="padding:16px 0">No contribution activity in '+year+'.</div></div>';
     $("#activityList").innerHTML=html;
@@ -152,19 +165,77 @@
     requestAnimationFrame(()=>$$(".act-bar i",$("#activityList")).forEach(i=>i.style.transform="scaleX("+i.dataset.w+")"));
   }
   $("#showMore").addEventListener("click",()=>{expanded=!expanded;renderActivity(curYear);});
-  renderGraph(curYear); renderActivity(curYear);
 
-  /* stats counter */
-  const statIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,target=+el.dataset.count,t0=performance.now(),dur=1400;(function step(t){const p=Math.min((t-t0)/dur,1),ez=1-Math.pow(1-p,3);el.textContent=Math.floor(target*ez).toLocaleString("en-US");if(p<1)requestAnimationFrame(step);})(t0);statIO.unobserve(el);}),{threshold:.5});
-  $$(".stat-card .num").forEach(el=>statIO.observe(el));
+  /* stats counters */
+  function renderStats(){
+    const targets={fans:D.profile.fans,likes:D.profile.likes,archives:D.profile.archiveCount,following:D.profile.following};
+    $(".stat-card .num").forEach(el=>{
+      const key=el.dataset.key;
+      if(key&&targets[key]!=null){el.dataset.count=targets[key];el.textContent=(+targets[key]).toLocaleString("en-US");}
+    });
+    $("#cntAll").textContent=D.videos.length;
+  }
+  let statsAnimated=false;
+  function observeStats(){
+    if(statsAnimated)return; statsAnimated=true;
+    $(".stat-card .num").forEach(el=>{
+      const target=+el.dataset.count,t0=performance.now(),dur=1400;
+      el.textContent="0";
+      (function step(t){const p=Math.min((t-t0)/dur,1),ez=1-Math.pow(1-p,3);el.textContent=Math.floor(target*ez).toLocaleString("en-US");if(p<1)requestAnimationFrame(step);})(t0);
+    });
+  }
 
   /* chart */
-  const top5=byViews.slice(0,5),max=top5[0].play;
-  $("#chartBody").innerHTML=top5.map((v,i)=>'<div class="chart-row"><div class="chart-rank">0'+(i+1)+'</div><div class="chart-info"><span>'+v.title+'</span><div class="chart-bar"><i data-w="'+(v.play/max*100)+'"></i></div></div><div class="chart-val">'+fmt(v.play)+'</div></div>').join("");
-  const chartIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$(".chart-bar i",e.target).forEach(i=>i.style.transform="scaleX("+(i.dataset.w/100)+")");chartIO.unobserve(e.target);}}),{threshold:.3});
-  chartIO.observe($(".chart-panel"));
+  function renderChart(){
+    const top5=byViews.slice(0,5),max=top5[0]?.play||1;
+    $("#chartBody").innerHTML=top5.map((v,i)=>'<div class="chart-row"><div class="chart-rank">0'+(i+1)+'</div><div class="chart-info"><span>'+v.title+'</span><div class="chart-bar"><i data-w="'+(v.play/max*100)+'"></i></div></div><div class="chart-val">'+fmt(v.play)+'</div></div>').join("");
+    requestAnimationFrame(()=>$$(".chart-bar i",$("#chartBody")).forEach(i=>i.style.transform="scaleX("+(i.dataset.w/100)+")"));
+  }
 
   /* hero numbers */
-  $("#heroLikes").textContent=D.profile.likes.toLocaleString("en-US");
-  $("#heroFans").textContent=D.profile.fans.toLocaleString("en-US");
+  function renderHero(){
+    $("#heroLikes").textContent=D.profile.likes.toLocaleString("en-US");
+    $("#heroFans").textContent=D.profile.fans.toLocaleString("en-US");
+  }
+
+  /* build everything from current data */
+  function renderAll(){
+    byViews=[...D.videos].sort((a,b)=>b.play-a.play);
+    maxPlay=Math.max(1,...D.videos.map(v=>v.play));
+    buildYearData();
+    buildYearTabs();
+    renderWorks(); renderGraph(curYear); renderActivity(curYear); renderStats(); renderChart(); renderHero();
+  }
+  renderAll(); observeStats();
+
+  /* ===== SYNC ===== */
+  const syncBtn=$("#syncBtn"), syncText=$("#syncText"), toast=$("#toast");
+  function showToast(msg,ok=true){
+    toast.textContent=msg; toast.className="toast show"+(ok?"":" err");
+    clearTimeout(showToast._t); showToast._t=setTimeout(()=>toast.classList.remove("show"),3200);
+  }
+  function stamp(){
+    const s=D.profile.syncedAt;
+    if(s){const d=new Date(s);syncText.textContent="上次同步 "+d.toLocaleString("zh-CN",{hour12:false});}
+    else syncText.textContent="数据来自 BILIBILI API";
+  }
+  stamp();
+  syncBtn.addEventListener("click",async()=>{
+    if(syncBtn.classList.contains("busy"))return;
+    syncBtn.classList.add("busy"); syncBtn.disabled=true;
+    const old=syncBtn.dataset.label||syncBtn.textContent.trim();
+    syncBtn.textContent="同步中…";
+    try{
+      const r=await fetch("data.json?_ts="+Date.now(),{cache:"no-store"});
+      if(!r.ok)throw new Error("HTTP "+r.status);
+      const fresh=await r.json();
+      if(!fresh||!Array.isArray(fresh.videos)||!fresh.videos.length)throw new Error("bad data");
+      window.SITE_DATA=fresh; D=fresh; renderAll(); stamp();
+      showToast("✓ 已同步 "+fresh.videos.length+" 个视频");
+    }catch(e){
+      showToast("同步失败："+e.message,false);
+    }finally{
+      syncBtn.classList.remove("busy"); syncBtn.disabled=false; syncBtn.textContent=old;
+    }
+  });
 })();
