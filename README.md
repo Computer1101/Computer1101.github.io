@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-00e5ff?style=for-the-badge&logo=github)](https://computer1101.github.io/)
 
-科技感单页官网，数据来自 B 站公开 API（快照时间：2026-12-13）。
+Apple 玻璃拟态（glassmorphism）风格单页官网，数据来自 B 站公开 API（快照时间：2026-12-13）。
 
 ## 🌐 在线访问
 **GitHub Pages：** https://computer1101.github.io/
@@ -22,10 +22,11 @@ python -m http.server 8099 --directory <本目录>
 根目录的 `.nojekyll` 用于禁用 Jekyll，确保 `assets/` 等文件原样发布。
 
 ## 页面结构
-- 首页 Hero：头像、等级/勋章、实时时钟、B站/GitHub/粉丝群入口
-- 关于：身份元数据、技能卡片
+- 首页 Hero：渐变主视觉、头像光环、等级/勋章、实时时钟、B站/GitHub/粉丝群入口
+- 关于：身份元数据、玻璃质感技能卡片
 - 作品：32 个视频，按播放量排序，支持分类筛选（赤石科技/卡服机/其他）
-- 数据：粉丝/获赞/作品/关注计数器 + TOP5 播放量排行榜
+- 数据：粉丝/获赞/作品/关注计数器 + TOP5 播放量排行榜（玻璃图表）
+- 履历：时间线展示 B 站成长里程碑
 - 联络：B站/GitHub 按钮 + 粉丝群信息
 
 ## 文件说明
