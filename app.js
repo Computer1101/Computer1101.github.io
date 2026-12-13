@@ -169,7 +169,7 @@
   /* stats counters */
   function renderStats(){
     const targets={fans:D.profile.fans,likes:D.profile.likes,archives:D.profile.archiveCount,following:D.profile.following};
-    $(".stat-card .num").forEach(el=>{
+    $$(".stat-card .num").forEach(el=>{
       const key=el.dataset.key;
       if(key&&targets[key]!=null){el.dataset.count=targets[key];el.textContent=(+targets[key]).toLocaleString("en-US");}
     });
@@ -178,7 +178,7 @@
   let statsAnimated=false;
   function observeStats(){
     if(statsAnimated)return; statsAnimated=true;
-    $(".stat-card .num").forEach(el=>{
+    $$(".stat-card .num").forEach(el=>{
       const target=+el.dataset.count,t0=performance.now(),dur=1400;
       el.textContent="0";
       (function step(t){const p=Math.min((t-t0)/dur,1),ez=1-Math.pow(1-p,3);el.textContent=Math.floor(target*ez).toLocaleString("en-US");if(p<1)requestAnimationFrame(step);})(t0);
@@ -220,11 +220,11 @@
     else syncText.textContent="数据来自 BILIBILI API";
   }
   stamp();
+  const syncLabel=$(".sync-label",syncBtn);
   syncBtn.addEventListener("click",async()=>{
     if(syncBtn.classList.contains("busy"))return;
     syncBtn.classList.add("busy"); syncBtn.disabled=true;
-    const old=syncBtn.dataset.label||syncBtn.textContent.trim();
-    syncBtn.textContent="同步中…";
+    syncLabel.textContent="同步中…";
     try{
       const r=await fetch("data.json?_ts="+Date.now(),{cache:"no-store"});
       if(!r.ok)throw new Error("HTTP "+r.status);
@@ -235,7 +235,7 @@
     }catch(e){
       showToast("同步失败："+e.message,false);
     }finally{
-      syncBtn.classList.remove("busy"); syncBtn.disabled=false; syncBtn.textContent=old;
+      syncBtn.classList.remove("busy"); syncBtn.disabled=false; syncLabel.textContent="同步";
     }
   });
 })();
