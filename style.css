@@ -232,6 +232,12 @@ a{color:inherit;text-decoration:none}button{font-family:inherit}
 .work-meta b{color:var(--ink);font-weight:600}
 .work-meta .views b{color:var(--blue)}
 .works-more{text-align:center;margin-top:40px}
+.works-expand{font-family:inherit;color:var(--ink);border:1px solid var(--lg-edge);cursor:pointer}
+.works-expand:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.10)}
+[data-theme="dark"] .works-expand{background:rgba(255,255,255,.05);color:var(--ink);border-color:var(--lg-edge)}
+[data-theme="dark"] .works-expand:hover{background:rgba(255,255,255,.12)}
+#worksExpand{display:none;margin-top:32px}
+#worksExpand + .works-more{margin-top:18px}
 .empty-state{grid-column:1/-1;text-align:center;padding:60px;color:var(--sub)}
 
 /* ===== GITHUB-STYLE CONTRIBUTION GRAPH ===== */

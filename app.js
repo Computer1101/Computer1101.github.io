@@ -67,7 +67,7 @@
   /* ===== DATA-DRIVEN STATE ===== */
   let D = window.SITE_DATA;
   let byViews=[] , yearData={} , years=[] , curYear=2026 , expanded=true;
-  let activeFilter="all", activeSort="hot";
+  let activeFilter="all", activeSort="hot", worksExpanded=false;
 
   function classify(v){ const t=v.title; if(/卡服机|TPS|卡服/.test(t))return "server"; if(/赤石|镭射机|禁人塔|红石|赤石科技|EMP|地狱门/.test(t))return "redstone"; return "other"; }
 
@@ -83,7 +83,16 @@
       '<div class="work-body"><div class="work-title">'+v.title+'</div><div class="work-meta"><span class="views">▶ <b>'+fmt(v.play)+'</b></span><span>弹幕 <b>'+fmt(v.danmaku)+'</b></span><span>'+date.getFullYear()+"."+String(date.getMonth()+1).padStart(2,"0")+'</span></div></div></a>';
   }
   const grid=$("#cardGrid");
-  function renderWorks(){ const L=list(); grid.innerHTML=L.length?L.map(cardHTML).join(""):'<div class="empty-state">// NO DATA FOUND</div>'; observeReveals(grid); }
+  const WORKS_PREVIEW=9, expandWrap=$("#worksExpand"), expandBtn=$("#worksExpandBtn");
+  function renderWorks(){
+    const L=list(), over=L.length-WORKS_PREVIEW, preview=worksExpanded?L:L.slice(0,WORKS_PREVIEW);
+    grid.innerHTML=L.length?preview.map(cardHTML).join(""):'<div class="empty-state">// NO DATA FOUND</div>';
+    expandWrap.style.display=over>0?"block":"none";
+    expandBtn.textContent=worksExpanded?"收起视频 ↑":"展开其余 "+over+" 个视频 ↓";
+    observeReveals(grid);
+  }
+  expandBtn.addEventListener("click",()=>{worksExpanded=!worksExpanded;renderWorks();});
+  [$("#filterTabs"),$("#sortBtns")].forEach(el=>el.addEventListener("click",()=>{worksExpanded=false;}));
   $("#filterTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#filterTabs button").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeFilter=b.dataset.filter;renderWorks();});
   $("#sortBtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#sortBtns button").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeSort=b.dataset.sort;renderWorks();});
 
