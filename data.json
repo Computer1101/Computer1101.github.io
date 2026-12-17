@@ -6,14 +6,14 @@
     "avatar": "assets/avatar.jpg",
     "banner": "assets/space-banner.png",
     "sign": "我不是人类 粉丝群：1015987132",
-    "fans": 10109,
+    "fans": 10111,
     "following": 5000,
     "likes": 106921,
     "archiveCount": 397,
     "level": 5,
     "badge": "知名偶像",
     "github": "https://github.com/Computer1101",
-    "syncedAt": "2026-12-16T18:27:11.063Z",
+    "syncedAt": "2026-12-17T00:32:17.256Z",
     "plays": 2657747,
     "coins": 4275,
     "danmaku": 6595,
@@ -28,7 +28,7 @@
       "likes": 159,
       "shares": 9,
       "favs": 99,
-      "fans": 28
+      "fans": 30
     },
     "source": "bilibili-creator-api",
     "videoCount": 390,
@@ -38,7 +38,7 @@
     {
       "bvid": "BV18LCCzPEz5",
       "title": "假如我的世界被全网下架，会发生什么？",
-      "play": 10623,
+      "play": 10794,
       "danmaku": 229,
       "review": 115,
       "duration": "2:20",
@@ -46,14 +46,14 @@
       "cover": "assets/cover-BV18LCCzPEz5.webp",
       "url": "https://www.bilibili.com/video/BV18LCCzPEz5/",
       "desc": "本视频由DeepSeek燃烧3亿token制作\n感谢观看",
-      "like": 490,
-      "fav": 261,
+      "like": 497,
+      "fav": 269,
       "coin": 17
     },
     {
       "bvid": "BV1yDk4z3EWC",
       "title": "【赤石科技】滚木镭射机",
-      "play": 10678,
+      "play": 10682,
       "danmaku": 210,
       "review": 70,
       "duration": "0:59",
@@ -62,13 +62,13 @@
       "url": "https://www.bilibili.com/video/BV1yDk4z3EWC/",
       "desc": "來自中原一群夥伴結廬東南山，塵緣難盡默對寒窗龍珠合十在胸膛，秉承千年卓絕意志，潛修東南山，寧靜致遠風雨聲響，不絕如縷持香案，香火在雨中幾十個暑或寒，血脈相連一方苦行山，龍珠九轉12金光，返指五嶽和三江",
       "like": 1204,
-      "fav": 548,
+      "fav": 549,
       "coin": 32
     },
     {
       "bvid": "BV1if1uzXEvH",
       "title": "【赤石科技】王警卫镭射机",
-      "play": 11668,
+      "play": 11711,
       "danmaku": 226,
       "review": 82,
       "duration": "1:07",
@@ -76,14 +76,14 @@
       "cover": "assets/cover-BV1if1uzXEvH.webp",
       "url": "https://www.bilibili.com/video/BV1if1uzXEvH/",
       "desc": "仅供娱乐无不良引导\n本视频仅为科普与娱乐\n谢谢观看",
-      "like": 1204,
-      "fav": 646,
+      "like": 1206,
+      "fav": 649,
       "coin": 47
     },
     {
       "bvid": "BV1aosU6REPi",
       "title": "【赤石科技】DSH我的世界风关闭按钮",
-      "play": 898,
+      "play": 899,
       "danmaku": 1,
       "review": 11,
       "duration": "0:58",
@@ -128,7 +128,7 @@
     {
       "bvid": "BV1xpnh6nEL6",
       "title": "半年前的视频如今已经绝版了",
-      "play": 6582,
+      "play": 6583,
       "danmaku": 115,
       "review": 40,
       "duration": "1:46",
@@ -143,7 +143,7 @@
     {
       "bvid": "BV1nsJX6vEcW",
       "title": "【赤石科技】雪球地狱门卡服机",
-      "play": 2965,
+      "play": 2966,
       "danmaku": 113,
       "review": 23,
       "duration": "1:21",
@@ -203,7 +203,7 @@
     {
       "bvid": "BV1wVt16uEXd",
       "title": "【生日特别篇】生日蛋糕卡服机",
-      "play": 3153,
+      "play": 3155,
       "danmaku": 30,
       "review": 44,
       "duration": "1:33",
@@ -398,7 +398,7 @@
     {
       "bvid": "BV1QJKG6zEqn",
       "title": "【赤石科技】狐狸翻跟斗卡服机",
-      "play": 49453,
+      "play": 49457,
       "danmaku": 585,
       "review": 99,
       "duration": "1:05",
@@ -563,7 +563,7 @@
     {
       "bvid": "BV1kqdUBmEv7",
       "title": "[赤石科技]无敌少侠卡服机",
-      "play": 94560,
+      "play": 94573,
       "danmaku": 10,
       "review": 34,
       "duration": "0:25",
@@ -608,7 +608,7 @@
     {
       "bvid": "BV1qhSdBVEPt",
       "title": "【赤石科技】Intel NVIDIA AMD卡服机",
-      "play": 26711,
+      "play": 26712,
       "danmaku": 84,
       "review": 134,
       "duration": "2:38",
@@ -848,7 +848,7 @@
     {
       "bvid": "BV1mnieBYEyw",
       "title": "【赤石科技】可移动EMP",
-      "play": 55064,
+      "play": 55065,
       "danmaku": 30,
       "review": 72,
       "duration": "1:15",
@@ -908,7 +908,7 @@
     {
       "bvid": "BV1kRv6B6E9V",
       "title": "【赤石科技】可移动禁人塔",
-      "play": 146936,
+      "play": 146941,
       "danmaku": 31,
       "review": 166,
       "duration": "1:31",
@@ -983,7 +983,7 @@
     {
       "bvid": "BV1TUx5zTE7t",
       "title": "我：这只是一个EMP啊   腐竹：nm",
-      "play": 34212,
+      "play": 34214,
       "danmaku": 44,
       "review": 105,
       "duration": "4:10",
