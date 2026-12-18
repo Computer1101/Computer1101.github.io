@@ -6,14 +6,14 @@
     "avatar": "assets/avatar.jpg",
     "banner": "assets/space-banner.png",
     "sign": "我不是人类 粉丝群：1015987132",
-    "fans": 10124,
+    "fans": 10123,
     "following": 5000,
     "likes": 107096,
     "archiveCount": 397,
     "level": 5,
     "badge": "知名偶像",
     "github": "https://github.com/Computer1101",
-    "syncedAt": "2026-12-17T22:41:28.447Z",
+    "syncedAt": "2026-12-18T01:48:49.285Z",
     "plays": 2661525,
     "coins": 4281,
     "danmaku": 6601,
@@ -28,7 +28,7 @@
       "likes": 175,
       "shares": 16,
       "favs": 115,
-      "fans": 30
+      "fans": 29
     },
     "source": "bilibili-creator-api",
     "videoCount": 390,
@@ -38,7 +38,7 @@
     {
       "bvid": "BV18LCCzPEz5",
       "title": "假如我的世界被全网下架，会发生什么？",
-      "play": 12775,
+      "play": 12893,
       "danmaku": 239,
       "review": 128,
       "duration": "2:20",
@@ -46,14 +46,14 @@
       "cover": "assets/cover-BV18LCCzPEz5.webp",
       "url": "https://www.bilibili.com/video/BV18LCCzPEz5/",
       "desc": "本视频由DeepSeek燃烧3亿token制作\n感谢观看",
-      "like": 573,
-      "fav": 306,
+      "like": 574,
+      "fav": 308,
       "coin": 17
     },
     {
       "bvid": "BV1yDk4z3EWC",
       "title": "【赤石科技】滚木镭射机",
-      "play": 10885,
+      "play": 10889,
       "danmaku": 210,
       "review": 71,
       "duration": "0:59",
@@ -68,7 +68,7 @@
     {
       "bvid": "BV1if1uzXEvH",
       "title": "【赤石科技】王警卫镭射机",
-      "play": 12684,
+      "play": 12738,
       "danmaku": 227,
       "review": 87,
       "duration": "1:07",
@@ -76,7 +76,7 @@
       "cover": "assets/cover-BV1if1uzXEvH.webp",
       "url": "https://www.bilibili.com/video/BV1if1uzXEvH/",
       "desc": "仅供娱乐无不良引导\n本视频仅为科普与娱乐\n谢谢观看",
-      "like": 1254,
+      "like": 1256,
       "fav": 677,
       "coin": 47
     },
@@ -143,7 +143,7 @@
     {
       "bvid": "BV1nsJX6vEcW",
       "title": "【赤石科技】雪球地狱门卡服机",
-      "play": 2970,
+      "play": 2971,
       "danmaku": 113,
       "review": 23,
       "duration": "1:21",
@@ -278,7 +278,7 @@
     {
       "bvid": "BV1as3m6DE5X",
       "title": "【震撼首发】原版可移动EMP",
-      "play": 3458,
+      "play": 3460,
       "danmaku": 110,
       "review": 46,
       "duration": "0:54",
@@ -383,7 +383,7 @@
     {
       "bvid": "BV13eKE6sEKy",
       "title": "【赤石科技】火狐卡服机",
-      "play": 9943,
+      "play": 9946,
       "danmaku": 348,
       "review": 63,
       "duration": "1:18",
@@ -398,7 +398,7 @@
     {
       "bvid": "BV1QJKG6zEqn",
       "title": "【赤石科技】狐狸翻跟斗卡服机",
-      "play": 49472,
+      "play": 49473,
       "danmaku": 586,
       "review": 99,
       "duration": "1:05",
@@ -458,7 +458,7 @@
     {
       "bvid": "BV1qpT46oEBG",
       "title": "[模组介绍]Better TPS By 计算机1101 & WorkBuddy",
-      "play": 5011,
+      "play": 5012,
       "danmaku": 2,
       "review": 28,
       "duration": "1:50",
@@ -466,7 +466,7 @@
       "cover": "assets/cover-BV1qpT46oEBG.webp",
       "url": "https://www.bilibili.com/video/BV1qpT46oEBG/",
       "desc": "第一次做功能性mod，很垃圾，BUG很多，会修\n下载地址：https://www.curseforge.com/minecraft/mc-mods/better-tps\n音乐：BV1YS7G6uEBD",
-      "like": 249,
+      "like": 250,
       "fav": 253,
       "coin": 27
     },
@@ -488,7 +488,7 @@
     {
       "bvid": "BV1xg7S6hEvz",
       "title": "【爻光科技】来杯好茶爻一爻卡服机",
-      "play": 28816,
+      "play": 28817,
       "danmaku": 37,
       "review": 109,
       "duration": "0:53",
@@ -563,7 +563,7 @@
     {
       "bvid": "BV1kqdUBmEv7",
       "title": "[赤石科技]无敌少侠卡服机",
-      "play": 94693,
+      "play": 94702,
       "danmaku": 10,
       "review": 34,
       "duration": "0:25",
@@ -668,7 +668,7 @@
     {
       "bvid": "BV14ZwfzvENL",
       "title": "【赤石科技】PCL卡服机",
-      "play": 92340,
+      "play": 92341,
       "danmaku": 120,
       "review": 321,
       "duration": "1:33",
@@ -803,7 +803,7 @@
     {
       "bvid": "BV1yncEzyEPm",
       "title": "【赤石科技】EMP禁人塔",
-      "play": 62501,
+      "play": 62503,
       "danmaku": 41,
       "review": 134,
       "duration": "1:07",
@@ -848,7 +848,7 @@
     {
       "bvid": "BV1mnieBYEyw",
       "title": "【赤石科技】可移动EMP",
-      "play": 55069,
+      "play": 55071,
       "danmaku": 30,
       "review": 72,
       "duration": "1:15",
@@ -908,7 +908,7 @@
     {
       "bvid": "BV1kRv6B6E9V",
       "title": "【赤石科技】可移动禁人塔",
-      "play": 147026,
+      "play": 147031,
       "danmaku": 31,
       "review": 166,
       "duration": "1:31",
@@ -923,7 +923,7 @@
     {
       "bvid": "BV1dUm7B8EjM",
       "title": "【赤石科技】二向箔卡服机",
-      "play": 25007,
+      "play": 25008,
       "danmaku": 22,
       "review": 51,
       "duration": "0:49",
@@ -983,7 +983,7 @@
     {
       "bvid": "BV1TUx5zTE7t",
       "title": "我：这只是一个EMP啊   腐竹：nm",
-      "play": 34218,
+      "play": 34219,
       "danmaku": 44,
       "review": 105,
       "duration": "4:10",
