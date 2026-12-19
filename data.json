@@ -6,14 +6,14 @@
     "avatar": "assets/avatar.jpg",
     "banner": "assets/space-banner.png",
     "sign": "我不是人类 粉丝群：1015987132",
-    "fans": 10147,
+    "fans": 10148,
     "following": 5000,
     "likes": 107393,
     "archiveCount": 398,
     "level": 5,
     "badge": "知名偶像",
     "github": "https://github.com/Computer1101",
-    "syncedAt": "2026-12-19T18:28:28.593Z",
+    "syncedAt": "2026-12-19T21:38:11.373Z",
     "plays": 2669394,
     "coins": 4281,
     "danmaku": 6620,
@@ -28,7 +28,7 @@
       "likes": 154,
       "shares": 16,
       "favs": 95,
-      "fans": 24
+      "fans": 25
     },
     "source": "bilibili-creator-api",
     "videoCount": 390,
@@ -38,7 +38,7 @@
     {
       "bvid": "BV18LCCzPEz5",
       "title": "假如我的世界被全网下架，会发生什么？",
-      "play": 17969,
+      "play": 18038,
       "danmaku": 257,
       "review": 140,
       "duration": "2:20",
@@ -46,14 +46,14 @@
       "cover": "assets/cover-BV18LCCzPEz5.webp",
       "url": "https://www.bilibili.com/video/BV18LCCzPEz5/",
       "desc": "本视频由DeepSeek燃烧3亿token制作\n感谢观看",
-      "like": 762,
+      "like": 764,
       "fav": 410,
       "coin": 23
     },
     {
       "bvid": "BV1yDk4z3EWC",
       "title": "【赤石科技】滚木镭射机",
-      "play": 11536,
+      "play": 11541,
       "danmaku": 212,
       "review": 73,
       "duration": "0:59",
@@ -68,7 +68,7 @@
     {
       "bvid": "BV1if1uzXEvH",
       "title": "【赤石科技】王警卫镭射机",
-      "play": 15944,
+      "play": 15973,
       "danmaku": 230,
       "review": 93,
       "duration": "1:07",
@@ -77,7 +77,7 @@
       "url": "https://www.bilibili.com/video/BV1if1uzXEvH/",
       "desc": "仅供娱乐无不良引导\n本视频仅为科普与娱乐\n谢谢观看",
       "like": 1387,
-      "fav": 749,
+      "fav": 750,
       "coin": 49
     },
     {
@@ -308,7 +308,7 @@
     {
       "bvid": "BV1eJ3w6tE7j",
       "title": "赤石圈迎来大变",
-      "play": 3499,
+      "play": 3500,
       "danmaku": 82,
       "review": 42,
       "duration": "0:30",
@@ -353,7 +353,7 @@
     {
       "bvid": "BV19MKh6fErK",
       "title": "【赤石科技】verity卡服机",
-      "play": 167008,
+      "play": 167010,
       "danmaku": 257,
       "review": 186,
       "duration": "1:12",
@@ -383,7 +383,7 @@
     {
       "bvid": "BV13eKE6sEKy",
       "title": "【赤石科技】火狐卡服机",
-      "play": 9948,
+      "play": 9949,
       "danmaku": 348,
       "review": 63,
       "duration": "1:18",
@@ -473,7 +473,7 @@
     {
       "bvid": "BV1w9J56wEpV",
       "title": "【开源科技】GitHub卡服机",
-      "play": 7807,
+      "play": 7808,
       "danmaku": 25,
       "review": 73,
       "duration": "1:10",
@@ -563,7 +563,7 @@
     {
       "bvid": "BV1kqdUBmEv7",
       "title": "[赤石科技]无敌少侠卡服机",
-      "play": 94968,
+      "play": 94977,
       "danmaku": 10,
       "review": 34,
       "duration": "0:25",
@@ -878,7 +878,7 @@
     {
       "bvid": "BV1WWiuBsEMU",
       "title": "我采访到了威利旺卡本人",
-      "play": 33658,
+      "play": 33659,
       "danmaku": 32,
       "review": 92,
       "duration": "1:55",
@@ -908,7 +908,7 @@
     {
       "bvid": "BV1kRv6B6E9V",
       "title": "【赤石科技】可移动禁人塔",
-      "play": 147228,
+      "play": 147233,
       "danmaku": 31,
       "review": 166,
       "duration": "1:31",
