@@ -6,14 +6,14 @@
     "avatar": "assets/avatar.jpg",
     "banner": "assets/space-banner.png",
     "sign": "我不是人类 粉丝群：1015987132",
-    "fans": 10159,
+    "fans": 10162,
     "following": 5000,
     "likes": 107664,
-    "archiveCount": 398,
+    "archiveCount": 400,
     "level": 5,
     "badge": "知名偶像",
     "github": "https://github.com/Computer1101",
-    "syncedAt": "2026-12-20T10:51:31.654Z",
+    "syncedAt": "2026-12-20T15:58:24.297Z",
     "plays": 2675669,
     "coins": 4297,
     "danmaku": 6642,
@@ -28,62 +28,62 @@
       "likes": 271,
       "shares": 47,
       "favs": 131,
-      "fans": 23
+      "fans": 26
     },
     "source": "bilibili-creator-api",
     "videoCount": 390,
-    "pubedCount": 393
+    "pubedCount": 394
   },
   "videos": [
     {
       "bvid": "BV18LCCzPEz5",
       "title": "假如我的世界被全网下架，会发生什么？",
-      "play": 19243,
-      "danmaku": 261,
+      "play": 19811,
+      "danmaku": 263,
       "review": 142,
       "duration": "2:20",
       "pubdate": 1797135827,
       "cover": "assets/cover-BV18LCCzPEz5.webp",
       "url": "https://www.bilibili.com/video/BV18LCCzPEz5/",
       "desc": "本视频由DeepSeek燃烧3亿token制作\n感谢观看",
-      "like": 792,
-      "fav": 431,
+      "like": 810,
+      "fav": 441,
       "coin": 23
     },
     {
       "bvid": "BV1yDk4z3EWC",
       "title": "【赤石科技】滚木镭射机",
-      "play": 11844,
+      "play": 11938,
       "danmaku": 212,
-      "review": 74,
+      "review": 75,
       "duration": "0:59",
       "pubdate": 1796391815,
       "cover": "assets/cover-BV1yDk4z3EWC.webp",
       "url": "https://www.bilibili.com/video/BV1yDk4z3EWC/",
       "desc": "來自中原一群夥伴結廬東南山，塵緣難盡默對寒窗龍珠合十在胸膛，秉承千年卓絕意志，潛修東南山，寧靜致遠風雨聲響，不絕如縷持香案，香火在雨中幾十個暑或寒，血脈相連一方苦行山，龍珠九轉12金光，返指五嶽和三江",
-      "like": 1314,
-      "fav": 638,
+      "like": 1322,
+      "fav": 641,
       "coin": 34
     },
     {
       "bvid": "BV1if1uzXEvH",
       "title": "【赤石科技】王警卫镭射机",
-      "play": 16896,
-      "danmaku": 230,
+      "play": 17235,
+      "danmaku": 232,
       "review": 93,
       "duration": "1:07",
       "pubdate": 1795870395,
       "cover": "assets/cover-BV1if1uzXEvH.webp",
       "url": "https://www.bilibili.com/video/BV1if1uzXEvH/",
       "desc": "仅供娱乐无不良引导\n本视频仅为科普与娱乐\n谢谢观看",
-      "like": 1428,
-      "fav": 774,
+      "like": 1445,
+      "fav": 783,
       "coin": 55
     },
     {
       "bvid": "BV1aosU6REPi",
       "title": "【赤石科技】DSH我的世界风关闭按钮",
-      "play": 924,
+      "play": 925,
       "danmaku": 1,
       "review": 11,
       "duration": "0:58",
@@ -98,7 +98,7 @@
     {
       "bvid": "BV1sY4J6iEdJ",
       "title": "vibe知识大赏  | 卡服机",
-      "play": 1624,
+      "play": 1625,
       "danmaku": 37,
       "review": 12,
       "duration": "2:15",
@@ -128,7 +128,7 @@
     {
       "bvid": "BV1xpnh6nEL6",
       "title": "半年前的视频如今已经绝版了",
-      "play": 6631,
+      "play": 6643,
       "danmaku": 115,
       "review": 40,
       "duration": "1:46",
@@ -143,7 +143,7 @@
     {
       "bvid": "BV1nsJX6vEcW",
       "title": "【赤石科技】雪球地狱门卡服机",
-      "play": 2989,
+      "play": 2993,
       "danmaku": 113,
       "review": 23,
       "duration": "1:21",
@@ -233,8 +233,8 @@
     {
       "bvid": "BV1CUuq6qENE",
       "title": "【赤石科技】哈基米哈气卡服机",
-      "play": 3150,
-      "danmaku": 140,
+      "play": 3151,
+      "danmaku": 141,
       "review": 21,
       "duration": "0:51",
       "pubdate": 1786430544,
@@ -278,7 +278,7 @@
     {
       "bvid": "BV1as3m6DE5X",
       "title": "【震撼首发】原版可移动EMP",
-      "play": 3480,
+      "play": 3481,
       "danmaku": 110,
       "review": 46,
       "duration": "0:54",
@@ -293,7 +293,7 @@
     {
       "bvid": "BV1RSGP6BEt4",
       "title": "【赤石科技】蟑螂大炮卡服机",
-      "play": 105117,
+      "play": 105123,
       "danmaku": 272,
       "review": 195,
       "duration": "1:22",
@@ -302,7 +302,7 @@
       "url": "https://www.bilibili.com/video/BV1RSGP6BEt4/",
       "desc": "感谢：@小七不是校企  制作的Alex的生物 mod的修复模组\n感谢：@阿发额含量  帮我研发机器，太感谢了\n喜欢别忘了一键三连！\n谢谢你们的支持",
       "like": 4163,
-      "fav": 370,
+      "fav": 369,
       "coin": 75
     },
     {
@@ -323,7 +323,7 @@
     {
       "bvid": "BV1MP3g66EEL",
       "title": "【赤石科技】！？区区？！卡服机",
-      "play": 4851,
+      "play": 4852,
       "danmaku": 168,
       "review": 45,
       "duration": "1:09",
@@ -353,7 +353,7 @@
     {
       "bvid": "BV19MKh6fErK",
       "title": "【赤石科技】verity卡服机",
-      "play": 167022,
+      "play": 167029,
       "danmaku": 257,
       "review": 186,
       "duration": "1:12",
@@ -383,7 +383,7 @@
     {
       "bvid": "BV13eKE6sEKy",
       "title": "【赤石科技】火狐卡服机",
-      "play": 9954,
+      "play": 9956,
       "danmaku": 348,
       "review": 63,
       "duration": "1:18",
@@ -398,7 +398,7 @@
     {
       "bvid": "BV1QJKG6zEqn",
       "title": "【赤石科技】狐狸翻跟斗卡服机",
-      "play": 49514,
+      "play": 49520,
       "danmaku": 587,
       "review": 99,
       "duration": "1:05",
@@ -407,13 +407,13 @@
       "url": "https://www.bilibili.com/video/BV1QJKG6zEqn/",
       "desc": "感谢@Zxi2233  写的修复拴绳BUG的mod\n感谢@阿发额含量  的帮助\n谢谢！\n灵感：BV1bS6pBUE16\n记得关注我们！谢谢",
       "like": 2714,
-      "fav": 276,
+      "fav": 275,
       "coin": 55
     },
     {
       "bvid": "BV1RbNA6mEgp",
       "title": "【赤石科技】⚡️禁人书图书馆⚡️",
-      "play": 3527,
+      "play": 3529,
       "danmaku": 10,
       "review": 31,
       "duration": "0:57",
@@ -428,7 +428,7 @@
     {
       "bvid": "BV1YKT26gEnL",
       "title": "【赤石科技】YouTube禁人塔",
-      "play": 6458,
+      "play": 6459,
       "danmaku": 37,
       "review": 42,
       "duration": "1:13",
@@ -458,7 +458,7 @@
     {
       "bvid": "BV1qpT46oEBG",
       "title": "[模组介绍]Better TPS By 计算机1101 & WorkBuddy",
-      "play": 5028,
+      "play": 5029,
       "danmaku": 2,
       "review": 28,
       "duration": "1:50",
@@ -473,7 +473,7 @@
     {
       "bvid": "BV1w9J56wEpV",
       "title": "【开源科技】GitHub卡服机",
-      "play": 7810,
+      "play": 7812,
       "danmaku": 25,
       "review": 73,
       "duration": "1:10",
@@ -518,7 +518,7 @@
     {
       "bvid": "BV1nmRvBzE7f",
       "title": "【赤石科技】⚡️禁人书图书馆⚡️",
-      "play": 37011,
+      "play": 37013,
       "danmaku": 42,
       "review": 69,
       "duration": "1:02",
@@ -533,7 +533,7 @@
     {
       "bvid": "BV19aREB1EH7",
       "title": "【PVP】充气城堡",
-      "play": 9616,
+      "play": 9617,
       "danmaku": 11,
       "review": 24,
       "duration": "3:58",
@@ -548,7 +548,7 @@
     {
       "bvid": "BV1stoXBPErL",
       "title": "【赤石科技】PCL CE卡服机",
-      "play": 11217,
+      "play": 11218,
       "danmaku": 43,
       "review": 50,
       "duration": "1:31",
@@ -563,7 +563,7 @@
     {
       "bvid": "BV1kqdUBmEv7",
       "title": "[赤石科技]无敌少侠卡服机",
-      "play": 95070,
+      "play": 95107,
       "danmaku": 10,
       "review": 34,
       "duration": "0:25",
@@ -578,7 +578,7 @@
     {
       "bvid": "BV1LndnBRETd",
       "title": "【赤石科技】Edge卡服机",
-      "play": 11180,
+      "play": 11182,
       "danmaku": 79,
       "review": 54,
       "duration": "1:50",
@@ -587,7 +587,7 @@
       "url": "https://www.bilibili.com/video/BV1LndnBRETd/",
       "desc": "吓哭了，我电脑崩了10次了",
       "like": 524,
-      "fav": 150,
+      "fav": 149,
       "coin": 28
     },
     {
@@ -608,7 +608,7 @@
     {
       "bvid": "BV1qhSdBVEPt",
       "title": "【赤石科技】Intel NVIDIA AMD卡服机",
-      "play": 26727,
+      "play": 26730,
       "danmaku": 84,
       "review": 137,
       "duration": "2:38",
@@ -617,7 +617,7 @@
       "url": "https://www.bilibili.com/video/BV1qhSdBVEPt/",
       "desc": "【赤石科技】Intel NVIDIA AMD卡服机，本视频由@权威潘大杨  剪辑，在这里感谢一下",
       "like": 1295,
-      "fav": 514,
+      "fav": 513,
       "coin": 72
     },
     {
@@ -647,13 +647,13 @@
       "url": "https://www.bilibili.com/video/BV1TPXKB8EyB/",
       "desc": "饿啊，别限流，求你了，给点流量吧，我快饿死了，谢谢审核大人，祝你天天愉快\n哦对了，视频里的装置等我一万粉统一发",
       "like": 511,
-      "fav": 142,
+      "fav": 141,
       "coin": 50
     },
     {
       "bvid": "BV1hSAgz6EN7",
       "title": "【赤石科技】铁砧卡服机2.0",
-      "play": 13625,
+      "play": 13626,
       "danmaku": 47,
       "review": 101,
       "duration": "1:06",
@@ -662,13 +662,13 @@
       "url": "https://www.bilibili.com/video/BV1hSAgz6EN7/",
       "desc": "铁砧卡服机2.0\n感谢@MNLLJJ  提供的音乐，谢谢！",
       "like": 1019,
-      "fav": 293,
+      "fav": 292,
       "coin": 73
     },
     {
       "bvid": "BV14ZwfzvENL",
       "title": "【赤石科技】PCL卡服机",
-      "play": 92362,
+      "play": 92366,
       "danmaku": 120,
       "review": 321,
       "duration": "1:33",
@@ -677,13 +677,13 @@
       "url": "https://www.bilibili.com/video/BV14ZwfzvENL/",
       "desc": "你好",
       "like": 4083,
-      "fav": 1069,
+      "fav": 1068,
       "coin": 154
     },
     {
       "bvid": "BV1MZwKzRE31",
       "title": "【赤石科技】清雨Tpor卡服机",
-      "play": 13302,
+      "play": 13305,
       "danmaku": 40,
       "review": 61,
       "duration": "1:23",
@@ -698,7 +698,7 @@
     {
       "bvid": "BV1ogPsz4ED6",
       "title": "【赤石科技】Quilt卡服机",
-      "play": 10755,
+      "play": 10756,
       "danmaku": 41,
       "review": 108,
       "duration": "1:22",
@@ -707,7 +707,7 @@
       "url": "https://www.bilibili.com/video/BV1ogPsz4ED6/",
       "desc": "更新支持，这期视频做了5天\n呃呃啊啊\n其实是没灵感了awa\n给个三连吧\n这个视频真的很用心在做\n顺带一提，依旧写禁人书\n【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机【赤石科技】Quilt卡服机",
       "like": 887,
-      "fav": 172,
+      "fav": 171,
       "coin": 40
     },
     {
@@ -722,7 +722,7 @@
       "url": "https://www.bilibili.com/video/BV1EsPGzbEQy/",
       "desc": "【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机【赤石科技】Fabric卡服机",
       "like": 827,
-      "fav": 254,
+      "fav": 253,
       "coin": 33
     },
     {
@@ -737,7 +737,7 @@
       "url": "https://www.bilibili.com/video/BV1ddA8zTExm/",
       "desc": "点击输入文本\n【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机",
       "like": 644,
-      "fav": 201,
+      "fav": 200,
       "coin": 8
     },
     {
@@ -752,7 +752,7 @@
       "url": "https://www.bilibili.com/video/BV1LZftBWEtf/",
       "desc": "【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机【赤石科技】Forge卡服机赤石科技Forge卡服机",
       "like": 1789,
-      "fav": 525,
+      "fav": 524,
       "coin": 33
     },
     {
@@ -767,13 +767,13 @@
       "url": "https://www.bilibili.com/video/BV1VqfmBzEjG/",
       "desc": "依旧\n【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人塔【赤石科技】NeoForge转圈卡服机禁人赤石科技NeoForge转圈卡服机禁人塔赤石科技NeoForge转圈卡服机禁人塔",
       "like": 773,
-      "fav": 187,
+      "fav": 186,
       "coin": 20
     },
     {
       "bvid": "BV1U7ZiBfEv3",
       "title": "【赤石科技】三神人赤石接力赛",
-      "play": 12122,
+      "play": 12123,
       "danmaku": 12,
       "review": 53,
       "duration": "1:39",
@@ -797,13 +797,13 @@
       "url": "https://www.bilibili.com/video/BV1EnZNB4Eky/",
       "desc": "剪了一个多小时，要炸了",
       "like": 4233,
-      "fav": 1315,
+      "fav": 1313,
       "coin": 58
     },
     {
       "bvid": "BV1yncEzyEPm",
       "title": "【赤石科技】EMP禁人塔",
-      "play": 62506,
+      "play": 62509,
       "danmaku": 41,
       "review": 134,
       "duration": "1:07",
@@ -812,13 +812,13 @@
       "url": "https://www.bilibili.com/video/BV1yncEzyEPm/",
       "desc": "我要在简介写禁人书\n【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】EMP禁人塔【赤石科技】",
       "like": 3311,
-      "fav": 430,
+      "fav": 429,
       "coin": 28
     },
     {
       "bvid": "BV1abz6BAEyN",
       "title": "【赤石科技】Neoforge大火车",
-      "play": 28401,
+      "play": 28403,
       "danmaku": 77,
       "review": 103,
       "duration": "1:16",
@@ -842,13 +842,13 @@
       "url": "https://www.bilibili.com/video/BV1bnr2BSE1u/",
       "desc": "【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机【赤石科技】钢迪卡服机",
       "like": 416,
-      "fav": 88,
+      "fav": 87,
       "coin": 7
     },
     {
       "bvid": "BV1mnieBYEyw",
       "title": "【赤石科技】可移动EMP",
-      "play": 55076,
+      "play": 55080,
       "danmaku": 30,
       "review": 72,
       "duration": "1:15",
@@ -857,7 +857,7 @@
       "url": "https://www.bilibili.com/video/BV1mnieBYEyw/",
       "desc": "别限流！求求你！我可以给b站打赏！",
       "like": 3407,
-      "fav": 384,
+      "fav": 383,
       "coin": 49
     },
     {
@@ -872,13 +872,13 @@
       "url": "https://www.bilibili.com/video/BV1ozvUBXEfv/",
       "desc": "@权威潘大杨",
       "like": 988,
-      "fav": 92,
+      "fav": 91,
       "coin": 13
     },
     {
       "bvid": "BV1WWiuBsEMU",
       "title": "我采访到了威利旺卡本人",
-      "play": 33659,
+      "play": 33662,
       "danmaku": 32,
       "review": 92,
       "duration": "1:55",
@@ -893,7 +893,7 @@
     {
       "bvid": "BV1kcvCB5EFb",
       "title": "【赤石科技】微软卡服机",
-      "play": 80060,
+      "play": 80061,
       "danmaku": 172,
       "review": 190,
       "duration": "1:39",
@@ -902,13 +902,13 @@
       "url": "https://www.bilibili.com/video/BV1kcvCB5EFb/",
       "desc": "点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本",
       "like": 4880,
-      "fav": 1112,
+      "fav": 1111,
       "coin": 34
     },
     {
       "bvid": "BV1kRv6B6E9V",
       "title": "【赤石科技】可移动禁人塔",
-      "play": 147295,
+      "play": 147333,
       "danmaku": 31,
       "review": 166,
       "duration": "1:31",
@@ -916,14 +916,14 @@
       "cover": "assets/cover-BV1kRv6B6E9V.webp",
       "url": "https://www.bilibili.com/video/BV1kRv6B6E9V/",
       "desc": "技术与参演：@权威潘大杨  \n权威潘大杨在，别给我限流",
-      "like": 5411,
+      "like": 5412,
       "fav": 814,
       "coin": 61
     },
     {
       "bvid": "BV1dUm7B8EjM",
       "title": "【赤石科技】二向箔卡服机",
-      "play": 25014,
+      "play": 25015,
       "danmaku": 22,
       "review": 51,
       "duration": "0:49",
@@ -932,13 +932,13 @@
       "url": "https://www.bilibili.com/video/BV1dUm7B8EjM/",
       "desc": "2025 12 10制作",
       "like": 919,
-      "fav": 153,
+      "fav": 152,
       "coin": 9
     },
     {
       "bvid": "BV1e5SFBmEDX",
       "title": "我把海陆空三人做成了搞笑模组2.0",
-      "play": 24420,
+      "play": 24421,
       "danmaku": 10,
       "review": 52,
       "duration": "1:15",
@@ -977,13 +977,13 @@
       "url": "https://www.bilibili.com/video/BV1dD1DBJETh/",
       "desc": "点赞吧",
       "like": 590,
-      "fav": 92,
+      "fav": 91,
       "coin": 10
     },
     {
       "bvid": "BV1TUx5zTE7t",
       "title": "我：这只是一个EMP啊   腐竹：nm",
-      "play": 34230,
+      "play": 34231,
       "danmaku": 44,
       "review": 105,
       "duration": "4:10",
@@ -992,7 +992,7 @@
       "url": "https://www.bilibili.com/video/BV1TUx5zTE7t/",
       "desc": "点赞过100，下次到服务器里搞",
       "like": 952,
-      "fav": 340,
+      "fav": 339,
       "coin": 22
     }
   ]
