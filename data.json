@@ -6,14 +6,14 @@
     "avatar": "assets/avatar.jpg",
     "banner": "assets/space-banner.png",
     "sign": "我不是人类 粉丝群：1015987132",
-    "fans": 10842,
+    "fans": 10955,
     "following": 5000,
     "likes": 108501,
     "archiveCount": 399,
     "level": 5,
     "badge": "知名偶像",
     "github": "https://github.com/Computer1101",
-    "syncedAt": "2026-12-26T13:46:09.851Z",
+    "syncedAt": "2026-12-26T18:40:56.396Z",
     "plays": 2691561,
     "coins": 4337,
     "danmaku": 6770,
@@ -28,7 +28,7 @@
       "likes": 271,
       "shares": 92,
       "favs": 125,
-      "fans": 657
+      "fans": 770
     },
     "source": "bilibili-creator-api",
     "videoCount": 390,
@@ -38,52 +38,52 @@
     {
       "bvid": "BV18LCCzPEz5",
       "title": "假如我的世界被全网下架，会发生什么？",
-      "play": 24685,
-      "danmaku": 275,
-      "review": 163,
+      "play": 25013,
+      "danmaku": 277,
+      "review": 166,
       "duration": "2:20",
       "pubdate": 1797135827,
       "cover": "assets/cover-BV18LCCzPEz5.webp",
       "url": "https://www.bilibili.com/video/BV18LCCzPEz5/",
       "desc": "本视频由DeepSeek燃烧3亿token制作\n感谢观看",
-      "like": 1006,
-      "fav": 546,
+      "like": 1020,
+      "fav": 550,
       "coin": 33
     },
     {
       "bvid": "BV1yDk4z3EWC",
       "title": "【赤石科技】滚木镭射机",
-      "play": 19276,
-      "danmaku": 227,
-      "review": 137,
+      "play": 22946,
+      "danmaku": 234,
+      "review": 174,
       "duration": "0:59",
       "pubdate": 1796391815,
       "cover": "assets/cover-BV1yDk4z3EWC.webp",
       "url": "https://www.bilibili.com/video/BV1yDk4z3EWC/",
       "desc": "來自中原一群夥伴結廬東南山，塵緣難盡默對寒窗龍珠合十在胸膛，秉承千年卓絕意志，潛修東南山，寧靜致遠風雨聲響，不絕如縷持香案，香火在雨中幾十個暑或寒，血脈相連一方苦行山，龍珠九轉12金光，返指五嶽和三江",
-      "like": 2481,
-      "fav": 1186,
-      "coin": 55
+      "like": 3108,
+      "fav": 1414,
+      "coin": 68
     },
     {
       "bvid": "BV1if1uzXEvH",
       "title": "【赤石科技】王警卫镭射机",
-      "play": 43384,
-      "danmaku": 273,
-      "review": 367,
+      "play": 44577,
+      "danmaku": 276,
+      "review": 383,
       "duration": "1:07",
       "pubdate": 1795870395,
       "cover": "assets/cover-BV1if1uzXEvH.webp",
       "url": "https://www.bilibili.com/video/BV1if1uzXEvH/",
       "desc": "仅供娱乐无不良引导\n本视频仅为科普与娱乐\n谢谢观看",
-      "like": 5797,
-      "fav": 2661,
-      "coin": 135
+      "like": 5987,
+      "fav": 2703,
+      "coin": 138
     },
     {
       "bvid": "BV1aosU6REPi",
       "title": "【赤石科技】DSH我的世界风关闭按钮",
-      "play": 1121,
+      "play": 1174,
       "danmaku": 1,
       "review": 10,
       "duration": "0:58",
@@ -91,14 +91,14 @@
       "cover": "assets/cover-BV1aosU6REPi.webp",
       "url": "https://www.bilibili.com/video/BV1aosU6REPi/",
       "desc": "项目地址：https://github.com/Computer1101/dsh-redstone-close\n谢谢观看",
-      "like": 42,
+      "like": 44,
       "fav": 10,
       "coin": 2
     },
     {
       "bvid": "BV1sY4J6iEdJ",
       "title": "vibe知识大赏  | 卡服机",
-      "play": 1712,
+      "play": 1722,
       "danmaku": 40,
       "review": 12,
       "duration": "2:15",
@@ -106,7 +106,7 @@
       "cover": "assets/cover-BV1sY4J6iEdJ.webp",
       "url": "https://www.bilibili.com/video/BV1sY4J6iEdJ/",
       "desc": "每秒 20 次心跳，每次只有 50 毫秒——方块、鸡、红石、漏斗，全都活在这 50 毫秒里。\n这期讲两件事：卡服机到底是怎么把服务器按在地上的，以及服务器被卡住的时候，后台到底长什么样。\n前半段拆原理。一只鸡每 tick 也要走完整套 tick；红石不会「计算」，它只是不停通知周围「我变了」；区块只有进入视野才真正存在；每只怪都在算一条 A* 路。四种流量最终挤进同一根主线程，50 毫秒的预算被撑到 217 毫秒，TPS 就这么塌了。\n后半段切到后台视角。控制台刷出 Can't keep up，spark 火焰图里睡眠只剩 4%——健康服务器这里是 81%，剩下的全是 tickServer 在排队。然后 Watchdog 从 0 数到 60.00，一句 A single server tick took 60.00 seconds，exit(1)。\n最后是解药：entity-activation-range、max-entity-collisions，以及 Folia 把一个世界切成很多块，各自 tick 各自的方块。\n全片蓝色调、1080p60，跟着《Cloudeの小曲》的鼓点卡，没有一帧是静止的。看得爽就三连，评论区告诉我你被哪种机器卡过。",
-      "like": 69,
+      "like": 70,
       "fav": 21,
       "coin": 9
     },
@@ -128,7 +128,7 @@
     {
       "bvid": "BV1xpnh6nEL6",
       "title": "半年前的视频如今已经绝版了",
-      "play": 6760,
+      "play": 6765,
       "danmaku": 115,
       "review": 41,
       "duration": "1:46",
@@ -137,13 +137,13 @@
       "url": "https://www.bilibili.com/video/BV1xpnh6nEL6/",
       "desc": "晚安PCL\n这个视频就发BiliBili了",
       "like": 248,
-      "fav": 108,
+      "fav": 107,
       "coin": 12
     },
     {
       "bvid": "BV1nsJX6vEcW",
       "title": "【赤石科技】雪球地狱门卡服机",
-      "play": 3136,
+      "play": 3171,
       "danmaku": 113,
       "review": 23,
       "duration": "1:21",
@@ -173,7 +173,7 @@
     {
       "bvid": "BV1AfYA6KEp7",
       "title": "【嘉豪科技】三角洲卡服机",
-      "play": 1747,
+      "play": 1754,
       "danmaku": 63,
       "review": 22,
       "duration": "1:13",
@@ -181,14 +181,14 @@
       "cover": "assets/cover-BV1AfYA6KEp7.webp",
       "url": "https://www.bilibili.com/video/BV1AfYA6KEp7/",
       "desc": "往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤往里豪🐱‍👤 我累铜泥完🐱‍👤",
-      "like": 102,
+      "like": 104,
       "fav": 20,
       "coin": 16
     },
     {
       "bvid": "BV1YJYS6EEDR",
       "title": "【赤石科技】Apple卡服机",
-      "play": 2982,
+      "play": 2990,
       "danmaku": 222,
       "review": 26,
       "duration": "1:36",
@@ -196,14 +196,14 @@
       "cover": "assets/cover-BV1YJYS6EEDR.webp",
       "url": "https://www.bilibili.com/video/BV1YJYS6EEDR/",
       "desc": "好的好的",
-      "like": 306,
+      "like": 307,
       "fav": 58,
       "coin": 20
     },
     {
       "bvid": "BV1wVt16uEXd",
       "title": "【生日特别篇】生日蛋糕卡服机",
-      "play": 3199,
+      "play": 3216,
       "danmaku": 30,
       "review": 44,
       "duration": "1:33",
@@ -218,7 +218,7 @@
     {
       "bvid": "BV1sPbS6REez",
       "title": "【赤石科技】梦的翅膀受了伤禁人塔",
-      "play": 1609,
+      "play": 1612,
       "danmaku": 104,
       "review": 21,
       "duration": "1:01",
@@ -233,7 +233,7 @@
     {
       "bvid": "BV1CUuq6qENE",
       "title": "【赤石科技】哈基米哈气卡服机",
-      "play": 3171,
+      "play": 3173,
       "danmaku": 143,
       "review": 21,
       "duration": "0:51",
@@ -278,7 +278,7 @@
     {
       "bvid": "BV1as3m6DE5X",
       "title": "【震撼首发】原版可移动EMP",
-      "play": 3504,
+      "play": 3505,
       "danmaku": 110,
       "review": 46,
       "duration": "0:54",
@@ -293,7 +293,7 @@
     {
       "bvid": "BV1RSGP6BEt4",
       "title": "【赤石科技】蟑螂大炮卡服机",
-      "play": 105208,
+      "play": 105226,
       "danmaku": 272,
       "review": 195,
       "duration": "1:22",
@@ -301,14 +301,14 @@
       "cover": "assets/cover-BV1RSGP6BEt4.webp",
       "url": "https://www.bilibili.com/video/BV1RSGP6BEt4/",
       "desc": "感谢：@小七不是校企  制作的Alex的生物 mod的修复模组\n感谢：@阿发额含量  帮我研发机器，太感谢了\n喜欢别忘了一键三连！\n谢谢你们的支持",
-      "like": 4173,
+      "like": 4178,
       "fav": 371,
       "coin": 75
     },
     {
       "bvid": "BV1eJ3w6tE7j",
       "title": "赤石圈迎来大变",
-      "play": 3509,
+      "play": 3512,
       "danmaku": 82,
       "review": 42,
       "duration": "0:30",
@@ -323,7 +323,7 @@
     {
       "bvid": "BV1MP3g66EEL",
       "title": "【赤石科技】！？区区？！卡服机",
-      "play": 4869,
+      "play": 4872,
       "danmaku": 168,
       "review": 45,
       "duration": "1:09",
@@ -353,7 +353,7 @@
     {
       "bvid": "BV19MKh6fErK",
       "title": "【赤石科技】verity卡服机",
-      "play": 167091,
+      "play": 167095,
       "danmaku": 257,
       "review": 186,
       "duration": "1:12",
@@ -368,7 +368,7 @@
     {
       "bvid": "BV1eZK26rEkL",
       "title": "【赤石接力赛】经过12个人接力的大芬东西",
-      "play": 12714,
+      "play": 12716,
       "danmaku": 252,
       "review": 73,
       "duration": "4:11",
@@ -383,7 +383,7 @@
     {
       "bvid": "BV13eKE6sEKy",
       "title": "【赤石科技】火狐卡服机",
-      "play": 9974,
+      "play": 9976,
       "danmaku": 348,
       "review": 63,
       "duration": "1:18",
@@ -398,7 +398,7 @@
     {
       "bvid": "BV1QJKG6zEqn",
       "title": "【赤石科技】狐狸翻跟斗卡服机",
-      "play": 49650,
+      "play": 49660,
       "danmaku": 587,
       "review": 99,
       "duration": "1:05",
@@ -413,7 +413,7 @@
     {
       "bvid": "BV1RbNA6mEgp",
       "title": "【赤石科技】⚡️禁人书图书馆⚡️",
-      "play": 3545,
+      "play": 3547,
       "danmaku": 10,
       "review": 31,
       "duration": "0:57",
@@ -428,7 +428,7 @@
     {
       "bvid": "BV1YKT26gEnL",
       "title": "【赤石科技】YouTube禁人塔",
-      "play": 6479,
+      "play": 6482,
       "danmaku": 37,
       "review": 42,
       "duration": "1:13",
@@ -443,7 +443,7 @@
     {
       "bvid": "BV1wSMM6nEH5",
       "title": "【赤石科技】地狱门双子塔卡服机",
-      "play": 195943,
+      "play": 195968,
       "danmaku": 97,
       "review": 221,
       "duration": "1:50",
@@ -473,7 +473,7 @@
     {
       "bvid": "BV1w9J56wEpV",
       "title": "【开源科技】GitHub卡服机",
-      "play": 7850,
+      "play": 7862,
       "danmaku": 25,
       "review": 73,
       "duration": "1:10",
@@ -488,7 +488,7 @@
     {
       "bvid": "BV1xg7S6hEvz",
       "title": "【爻光科技】来杯好茶爻一爻卡服机",
-      "play": 28854,
+      "play": 28871,
       "danmaku": 37,
       "review": 109,
       "duration": "0:53",
@@ -518,7 +518,7 @@
     {
       "bvid": "BV1nmRvBzE7f",
       "title": "【赤石科技】⚡️禁人书图书馆⚡️",
-      "play": 37033,
+      "play": 37035,
       "danmaku": 42,
       "review": 69,
       "duration": "1:02",
@@ -533,7 +533,7 @@
     {
       "bvid": "BV19aREB1EH7",
       "title": "【PVP】充气城堡",
-      "play": 9617,
+      "play": 9618,
       "danmaku": 11,
       "review": 24,
       "duration": "3:58",
@@ -563,7 +563,7 @@
     {
       "bvid": "BV1kqdUBmEv7",
       "title": "[赤石科技]无敌少侠卡服机",
-      "play": 95904,
+      "play": 95950,
       "danmaku": 10,
       "review": 34,
       "duration": "0:25",
@@ -578,7 +578,7 @@
     {
       "bvid": "BV1LndnBRETd",
       "title": "【赤石科技】Edge卡服机",
-      "play": 11194,
+      "play": 11195,
       "danmaku": 79,
       "review": 54,
       "duration": "1:50",
@@ -608,7 +608,7 @@
     {
       "bvid": "BV1qhSdBVEPt",
       "title": "【赤石科技】Intel NVIDIA AMD卡服机",
-      "play": 26756,
+      "play": 26757,
       "danmaku": 84,
       "review": 137,
       "duration": "2:38",
@@ -668,7 +668,7 @@
     {
       "bvid": "BV14ZwfzvENL",
       "title": "【赤石科技】PCL卡服机",
-      "play": 92415,
+      "play": 92420,
       "danmaku": 120,
       "review": 321,
       "duration": "1:33",
@@ -677,7 +677,7 @@
       "url": "https://www.bilibili.com/video/BV14ZwfzvENL/",
       "desc": "你好",
       "like": 4084,
-      "fav": 1068,
+      "fav": 1069,
       "coin": 154
     },
     {
@@ -713,7 +713,7 @@
     {
       "bvid": "BV1EsPGzbEQy",
       "title": "【赤石科技】Fabric卡服机",
-      "play": 17248,
+      "play": 17249,
       "danmaku": 77,
       "review": 105,
       "duration": "1:28",
@@ -728,7 +728,7 @@
     {
       "bvid": "BV1ddA8zTExm",
       "title": "【赤石科技】Minecraft卡服机",
-      "play": 9659,
+      "play": 9660,
       "danmaku": 24,
       "review": 58,
       "duration": "1:18",
@@ -737,7 +737,7 @@
       "url": "https://www.bilibili.com/video/BV1ddA8zTExm/",
       "desc": "点击输入文本\n【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机【赤石科技】Minecraft卡服机",
       "like": 644,
-      "fav": 200,
+      "fav": 201,
       "coin": 8
     },
     {
@@ -788,7 +788,7 @@
     {
       "bvid": "BV1EnZNB4Eky",
       "title": "致敬传奇卡服王",
-      "play": 51315,
+      "play": 51316,
       "danmaku": 32,
       "review": 158,
       "duration": "0:38",
@@ -818,7 +818,7 @@
     {
       "bvid": "BV1abz6BAEyN",
       "title": "【赤石科技】Neoforge大火车",
-      "play": 28456,
+      "play": 28458,
       "danmaku": 77,
       "review": 103,
       "duration": "1:16",
@@ -848,7 +848,7 @@
     {
       "bvid": "BV1mnieBYEyw",
       "title": "【赤石科技】可移动EMP",
-      "play": 55119,
+      "play": 55121,
       "danmaku": 30,
       "review": 72,
       "duration": "1:15",
@@ -893,7 +893,7 @@
     {
       "bvid": "BV1kcvCB5EFb",
       "title": "【赤石科技】微软卡服机",
-      "play": 80073,
+      "play": 80074,
       "danmaku": 172,
       "review": 190,
       "duration": "1:39",
@@ -902,13 +902,13 @@
       "url": "https://www.bilibili.com/video/BV1kcvCB5EFb/",
       "desc": "点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本点击输入文本",
       "like": 4880,
-      "fav": 1111,
+      "fav": 1112,
       "coin": 34
     },
     {
       "bvid": "BV1kRv6B6E9V",
       "title": "【赤石科技】可移动禁人塔",
-      "play": 147852,
+      "play": 147873,
       "danmaku": 31,
       "review": 166,
       "duration": "1:31",
@@ -916,14 +916,14 @@
       "cover": "assets/cover-BV1kRv6B6E9V.webp",
       "url": "https://www.bilibili.com/video/BV1kRv6B6E9V/",
       "desc": "技术与参演：@权威潘大杨  \n权威潘大杨在，别给我限流",
-      "like": 5417,
-      "fav": 814,
+      "like": 5419,
+      "fav": 815,
       "coin": 61
     },
     {
       "bvid": "BV1dUm7B8EjM",
       "title": "【赤石科技】二向箔卡服机",
-      "play": 25040,
+      "play": 25041,
       "danmaku": 22,
       "review": 51,
       "duration": "0:49",
@@ -932,13 +932,13 @@
       "url": "https://www.bilibili.com/video/BV1dUm7B8EjM/",
       "desc": "2025 12 10制作",
       "like": 919,
-      "fav": 152,
+      "fav": 153,
       "coin": 9
     },
     {
       "bvid": "BV1e5SFBmEDX",
       "title": "我把海陆空三人做成了搞笑模组2.0",
-      "play": 24428,
+      "play": 24429,
       "danmaku": 10,
       "review": 52,
       "duration": "1:15",
@@ -983,7 +983,7 @@
     {
       "bvid": "BV1TUx5zTE7t",
       "title": "我：这只是一个EMP啊   腐竹：nm",
-      "play": 34259,
+      "play": 34262,
       "danmaku": 44,
       "review": 105,
       "duration": "4:10",
