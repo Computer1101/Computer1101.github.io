@@ -6,14 +6,14 @@
     "avatar": "assets/avatar.jpg",
     "banner": "assets/space-banner.png",
     "sign": "我不是人类 粉丝群：1015987132",
-    "fans": 11360,
+    "fans": 11370,
     "following": 5000,
     "likes": 142272,
     "archiveCount": 399,
     "level": 5,
     "badge": "知名偶像",
     "github": "https://github.com/Computer1101",
-    "syncedAt": "2026-12-28T14:44:40.974Z",
+    "syncedAt": "2026-12-28T23:59:10.026Z",
     "plays": 2913800,
     "coins": 5774,
     "danmaku": 7370,
@@ -28,7 +28,7 @@
       "likes": 8866,
       "shares": 2679,
       "favs": 3379,
-      "fans": 440
+      "fans": 450
     },
     "source": "bilibili-creator-api",
     "videoCount": 390,
@@ -38,47 +38,47 @@
     {
       "bvid": "BV18LCCzPEz5",
       "title": "假如我的世界被全网下架，会发生什么？",
-      "play": 26427,
-      "danmaku": 283,
+      "play": 26503,
+      "danmaku": 284,
       "review": 169,
       "duration": "2:20",
       "pubdate": 1797135827,
       "cover": "assets/cover-BV18LCCzPEz5.webp",
       "url": "https://www.bilibili.com/video/BV18LCCzPEz5/",
       "desc": "本视频由DeepSeek燃烧3亿token制作\n感谢观看",
-      "like": 1078,
-      "fav": 582,
+      "like": 1080,
+      "fav": 583,
       "coin": 33
     },
     {
       "bvid": "BV1yDk4z3EWC",
       "title": "【赤石科技】滚木镭射机",
-      "play": 41253,
-      "danmaku": 268,
-      "review": 313,
+      "play": 41915,
+      "danmaku": 269,
+      "review": 314,
       "duration": "0:59",
       "pubdate": 1796391815,
       "cover": "assets/cover-BV1yDk4z3EWC.webp",
       "url": "https://www.bilibili.com/video/BV1yDk4z3EWC/",
       "desc": "來自中原一群夥伴結廬東南山，塵緣難盡默對寒窗龍珠合十在胸膛，秉承千年卓絕意志，潛修東南山，寧靜致遠風雨聲響，不絕如縷持香案，香火在雨中幾十個暑或寒，血脈相連一方苦行山，龍珠九轉12金光，返指五嶽和三江",
-      "like": 5691,
-      "fav": 2428,
-      "coin": 124
+      "like": 5780,
+      "fav": 2455,
+      "coin": 127
     },
     {
       "bvid": "BV1if1uzXEvH",
       "title": "【赤石科技】王警卫镭射机",
-      "play": 54782,
-      "danmaku": 289,
-      "review": 437,
+      "play": 55536,
+      "danmaku": 291,
+      "review": 440,
       "duration": "1:07",
       "pubdate": 1795870395,
       "cover": "assets/cover-BV1if1uzXEvH.webp",
       "url": "https://www.bilibili.com/video/BV1if1uzXEvH/",
       "desc": "仅供娱乐无不良引导\n本视频仅为科普与娱乐\n谢谢观看",
-      "like": 6835,
-      "fav": 3049,
-      "coin": 175
+      "like": 6886,
+      "fav": 3067,
+      "coin": 177
     },
     {
       "bvid": "BV1aosU6REPi",
@@ -143,7 +143,7 @@
     {
       "bvid": "BV1nsJX6vEcW",
       "title": "【赤石科技】雪球地狱门卡服机",
-      "play": 3266,
+      "play": 3267,
       "danmaku": 113,
       "review": 23,
       "duration": "1:21",
@@ -203,7 +203,7 @@
     {
       "bvid": "BV1wVt16uEXd",
       "title": "【生日特别篇】生日蛋糕卡服机",
-      "play": 3247,
+      "play": 3248,
       "danmaku": 30,
       "review": 44,
       "duration": "1:33",
@@ -233,7 +233,7 @@
     {
       "bvid": "BV1CUuq6qENE",
       "title": "【赤石科技】哈基米哈气卡服机",
-      "play": 3186,
+      "play": 3187,
       "danmaku": 144,
       "review": 21,
       "duration": "0:51",
@@ -278,7 +278,7 @@
     {
       "bvid": "BV1as3m6DE5X",
       "title": "【震撼首发】原版可移动EMP",
-      "play": 3516,
+      "play": 3517,
       "danmaku": 110,
       "review": 46,
       "duration": "0:54",
@@ -293,7 +293,7 @@
     {
       "bvid": "BV1RSGP6BEt4",
       "title": "【赤石科技】蟑螂大炮卡服机",
-      "play": 105335,
+      "play": 105336,
       "danmaku": 273,
       "review": 195,
       "duration": "1:22",
@@ -353,7 +353,7 @@
     {
       "bvid": "BV19MKh6fErK",
       "title": "【赤石科技】verity卡服机",
-      "play": 167130,
+      "play": 167131,
       "danmaku": 257,
       "review": 186,
       "duration": "1:12",
@@ -383,7 +383,7 @@
     {
       "bvid": "BV13eKE6sEKy",
       "title": "【赤石科技】火狐卡服机",
-      "play": 9989,
+      "play": 9992,
       "danmaku": 348,
       "review": 63,
       "duration": "1:18",
@@ -398,7 +398,7 @@
     {
       "bvid": "BV1QJKG6zEqn",
       "title": "【赤石科技】狐狸翻跟斗卡服机",
-      "play": 49756,
+      "play": 49763,
       "danmaku": 588,
       "review": 99,
       "duration": "1:05",
@@ -407,13 +407,13 @@
       "url": "https://www.bilibili.com/video/BV1QJKG6zEqn/",
       "desc": "感谢@Zxi2233  写的修复拴绳BUG的mod\n感谢@阿发额含量  的帮助\n谢谢！\n灵感：BV1bS6pBUE16\n记得关注我们！谢谢",
       "like": 2727,
-      "fav": 278,
+      "fav": 279,
       "coin": 55
     },
     {
       "bvid": "BV1RbNA6mEgp",
       "title": "【赤石科技】⚡️禁人书图书馆⚡️",
-      "play": 3558,
+      "play": 3559,
       "danmaku": 10,
       "review": 31,
       "duration": "0:57",
@@ -428,7 +428,7 @@
     {
       "bvid": "BV1YKT26gEnL",
       "title": "【赤石科技】YouTube禁人塔",
-      "play": 6502,
+      "play": 6503,
       "danmaku": 38,
       "review": 42,
       "duration": "1:13",
@@ -443,7 +443,7 @@
     {
       "bvid": "BV1wSMM6nEH5",
       "title": "【赤石科技】地狱门双子塔卡服机",
-      "play": 196121,
+      "play": 196138,
       "danmaku": 97,
       "review": 221,
       "duration": "1:50",
@@ -451,7 +451,7 @@
       "cover": "assets/cover-BV1wSMM6nEH5.webp",
       "url": "https://www.bilibili.com/video/BV1wSMM6nEH5/",
       "desc": "雷霆科技\n记得关注我和阿发哦！\n灵感与教程：BV16Vf8BwEMs\n谢谢大家的支持！",
-      "like": 7568,
+      "like": 7569,
       "fav": 969,
       "coin": 146
     },
@@ -563,7 +563,7 @@
     {
       "bvid": "BV1kqdUBmEv7",
       "title": "[赤石科技]无敌少侠卡服机",
-      "play": 96370,
+      "play": 96422,
       "danmaku": 10,
       "review": 34,
       "duration": "0:25",
@@ -578,7 +578,7 @@
     {
       "bvid": "BV1LndnBRETd",
       "title": "【赤石科技】Edge卡服机",
-      "play": 11208,
+      "play": 11210,
       "danmaku": 79,
       "review": 54,
       "duration": "1:50",
@@ -593,7 +593,7 @@
     {
       "bvid": "BV15cDCBuEeV",
       "title": "【赤石科技】Visual Studio Code卡服机",
-      "play": 9661,
+      "play": 9663,
       "danmaku": 34,
       "review": 122,
       "duration": "1:43",
@@ -608,7 +608,7 @@
     {
       "bvid": "BV1qhSdBVEPt",
       "title": "【赤石科技】Intel NVIDIA AMD卡服机",
-      "play": 26768,
+      "play": 26770,
       "danmaku": 84,
       "review": 137,
       "duration": "2:38",
@@ -623,7 +623,7 @@
     {
       "bvid": "BV1dGDKBKEV8",
       "title": "【赤石科技】OpenGL_Vulkan卡服机",
-      "play": 20267,
+      "play": 20269,
       "danmaku": 65,
       "review": 81,
       "duration": "1:32",
@@ -653,7 +653,7 @@
     {
       "bvid": "BV1hSAgz6EN7",
       "title": "【赤石科技】铁砧卡服机2.0",
-      "play": 13638,
+      "play": 13639,
       "danmaku": 47,
       "review": 101,
       "duration": "1:06",
@@ -668,7 +668,7 @@
     {
       "bvid": "BV14ZwfzvENL",
       "title": "【赤石科技】PCL卡服机",
-      "play": 92447,
+      "play": 92449,
       "danmaku": 120,
       "review": 322,
       "duration": "1:33",
@@ -713,7 +713,7 @@
     {
       "bvid": "BV1EsPGzbEQy",
       "title": "【赤石科技】Fabric卡服机",
-      "play": 17254,
+      "play": 17255,
       "danmaku": 77,
       "review": 105,
       "duration": "1:28",
@@ -728,7 +728,7 @@
     {
       "bvid": "BV1ddA8zTExm",
       "title": "【赤石科技】Minecraft卡服机",
-      "play": 9665,
+      "play": 9666,
       "danmaku": 24,
       "review": 58,
       "duration": "1:18",
@@ -743,7 +743,7 @@
     {
       "bvid": "BV1LZftBWEtf",
       "title": "【赤石科技】Forge卡服机",
-      "play": 32145,
+      "play": 32147,
       "danmaku": 91,
       "review": 127,
       "duration": "1:24",
@@ -758,7 +758,7 @@
     {
       "bvid": "BV1VqfmBzEjG",
       "title": "【赤石科技】NeoForge转圈卡服机禁人塔",
-      "play": 13702,
+      "play": 13704,
       "danmaku": 46,
       "review": 60,
       "duration": "1:06",
@@ -818,7 +818,7 @@
     {
       "bvid": "BV1abz6BAEyN",
       "title": "【赤石科技】Neoforge大火车",
-      "play": 28467,
+      "play": 28468,
       "danmaku": 77,
       "review": 103,
       "duration": "1:16",
@@ -908,7 +908,7 @@
     {
       "bvid": "BV1kRv6B6E9V",
       "title": "【赤石科技】可移动禁人塔",
-      "play": 148080,
+      "play": 148103,
       "danmaku": 31,
       "review": 166,
       "duration": "1:31",
@@ -938,7 +938,7 @@
     {
       "bvid": "BV1e5SFBmEDX",
       "title": "我把海陆空三人做成了搞笑模组2.0",
-      "play": 24441,
+      "play": 24442,
       "danmaku": 10,
       "review": 52,
       "duration": "1:15",
@@ -983,7 +983,7 @@
     {
       "bvid": "BV1TUx5zTE7t",
       "title": "我：这只是一个EMP啊   腐竹：nm",
-      "play": 34281,
+      "play": 34283,
       "danmaku": 44,
       "review": 105,
       "duration": "4:10",
